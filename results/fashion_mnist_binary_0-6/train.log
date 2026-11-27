@@ -1,0 +1,281 @@
+16:24:21 | INFO    | run directory: results/fashion_mnist_binary_0-6
+16:24:21 | INFO    | config: {'dataset': 'fashion_mnist', 'classes': (0, 6), 'n_train_per_class': 500, 'n_val_per_class': 100, 'n_test_per_class': None, 'batch_size': 32, 'epochs': 15, 'lr': 0.01, 'quantum_lr': 0.05, 'weight_decay': 0.0001, 'n_features': 4, 'n_layers': 6, 'ansatz': 'strongly_entangling', 'reupload': False, 'diff_method': 'backprop', 'train_noise': 0.0, 'init_std': 0.1, 'hidden_dim': 32, 'channels': (8, 16), 'dropout': 0.1, 'seed': 0, 'data_dir': 'data', 'output_dir': 'results', 'tag': ''}
+16:24:41 | INFO    | seed 0 | fashion_mnist | classes ['T-shirt/top', 'Shirt'] | train 1000 / val 200 / test 2000
+16:24:41 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 4, 'head': 76, 'total': 9712}
+16:24:41 | INFO    | hybrid epoch  1/15 | train loss 0.7229 acc  55.60% | val loss 0.8033 acc  50.50% | 0.6s
+16:24:42 | INFO    | hybrid epoch  2/15 | train loss 0.6381 acc  64.60% | val loss 0.5321 acc  81.50% | 0.7s
+16:24:42 | INFO    | hybrid epoch  3/15 | train loss 0.5578 acc  72.00% | val loss 0.4615 acc  79.50% | 0.6s
+16:24:43 | INFO    | hybrid epoch  4/15 | train loss 0.5015 acc  76.70% | val loss 0.4910 acc  77.00% | 0.6s
+16:24:44 | INFO    | hybrid epoch  5/15 | train loss 0.4746 acc  79.50% | val loss 0.4176 acc  82.00% | 0.6s
+16:24:44 | INFO    | hybrid epoch  6/15 | train loss 0.4239 acc  81.30% | val loss 0.4662 acc  76.00% | 0.6s
+16:24:45 | INFO    | hybrid epoch  7/15 | train loss 0.4255 acc  82.20% | val loss 0.4224 acc  79.00% | 0.6s
+16:24:45 | INFO    | hybrid epoch  8/15 | train loss 0.4143 acc  82.10% | val loss 0.8239 acc  58.50% | 0.6s
+16:24:46 | INFO    | hybrid epoch  9/15 | train loss 0.3874 acc  84.30% | val loss 0.4780 acc  79.50% | 0.6s
+16:24:47 | INFO    | hybrid epoch 10/15 | train loss 0.3739 acc  84.10% | val loss 0.4699 acc  79.00% | 0.6s
+16:24:47 | INFO    | hybrid epoch 11/15 | train loss 0.3544 acc  84.70% | val loss 0.3387 acc  82.50% | 0.6s
+16:24:48 | INFO    | hybrid epoch 12/15 | train loss 0.3356 acc  86.40% | val loss 0.4590 acc  79.00% | 0.6s
+16:24:48 | INFO    | hybrid epoch 13/15 | train loss 0.2957 acc  87.80% | val loss 0.4153 acc  81.00% | 0.6s
+16:24:49 | INFO    | hybrid epoch 14/15 | train loss 0.2947 acc  88.30% | val loss 0.4534 acc  80.50% | 0.6s
+16:24:49 | INFO    | hybrid epoch 15/15 | train loss 0.3006 acc  87.50% | val loss 0.3571 acc  83.50% | 0.6s
+16:25:01 | INFO    | probe | MLP on frozen features 82.15% | logistic regression 83.45%
+16:25:01 | INFO    | hybrid | test accuracy 82.30% | macro-F1 0.8226 | 8.8s
+16:25:01 | INFO    | cnn | parameters {'feature_extractor': 9496, 'head': 66, 'total': 9562}
+16:25:01 | INFO    | cnn    epoch  1/15 | train loss 0.5335 acc  74.90% | val loss 0.6443 acc  78.50% | 0.2s
+16:25:01 | INFO    | cnn    epoch  2/15 | train loss 0.5216 acc  77.20% | val loss 0.4093 acc  82.00% | 0.2s
+16:25:01 | INFO    | cnn    epoch  3/15 | train loss 0.4351 acc  80.50% | val loss 0.3805 acc  84.50% | 0.2s
+16:25:01 | INFO    | cnn    epoch  4/15 | train loss 0.3800 acc  83.80% | val loss 0.3782 acc  83.50% | 0.2s
+16:25:01 | INFO    | cnn    epoch  5/15 | train loss 0.3724 acc  82.40% | val loss 0.6305 acc  69.00% | 0.2s
+16:25:02 | INFO    | cnn    epoch  6/15 | train loss 0.3944 acc  83.10% | val loss 0.3455 acc  83.50% | 0.2s
+16:25:02 | INFO    | cnn    epoch  7/15 | train loss 0.3448 acc  83.60% | val loss 0.3446 acc  85.50% | 0.2s
+16:25:02 | INFO    | cnn    epoch  8/15 | train loss 0.3319 acc  84.80% | val loss 0.3512 acc  85.00% | 0.2s
+16:25:02 | INFO    | cnn    epoch  9/15 | train loss 0.3127 acc  86.50% | val loss 0.3191 acc  86.00% | 0.2s
+16:25:02 | INFO    | cnn    epoch 10/15 | train loss 0.3011 acc  87.10% | val loss 0.3593 acc  84.50% | 0.2s
+16:25:03 | INFO    | cnn    epoch 11/15 | train loss 0.2874 acc  87.20% | val loss 0.3049 acc  87.50% | 0.2s
+16:25:03 | INFO    | cnn    epoch 12/15 | train loss 0.2748 acc  88.60% | val loss 0.3038 acc  88.50% | 0.2s
+16:25:03 | INFO    | cnn    epoch 13/15 | train loss 0.2682 acc  88.50% | val loss 0.3134 acc  84.50% | 0.2s
+16:25:03 | INFO    | cnn    epoch 14/15 | train loss 0.2540 acc  90.20% | val loss 0.3050 acc  87.00% | 0.2s
+16:25:03 | INFO    | cnn    epoch 15/15 | train loss 0.2519 acc  89.70% | val loss 0.3079 acc  86.50% | 0.2s
+16:25:03 | INFO    | cnn | test accuracy 84.90% | macro-F1 0.8488 | 2.6s
+16:25:03 | INFO    | mlp | parameters {'feature_extractor': 9636, 'head': 79, 'total': 9715}
+16:25:03 | INFO    | mlp    epoch  1/15 | train loss 0.5451 acc  73.50% | val loss 0.4383 acc  81.50% | 0.2s
+16:25:04 | INFO    | mlp    epoch  2/15 | train loss 0.4260 acc  81.40% | val loss 0.4594 acc  81.50% | 0.2s
+16:25:04 | INFO    | mlp    epoch  3/15 | train loss 0.3853 acc  83.00% | val loss 0.3998 acc  83.50% | 0.2s
+16:25:04 | INFO    | mlp    epoch  4/15 | train loss 0.3994 acc  82.80% | val loss 0.4019 acc  83.50% | 0.2s
+16:25:04 | INFO    | mlp    epoch  5/15 | train loss 0.3724 acc  82.90% | val loss 0.4239 acc  82.50% | 0.2s
+16:25:04 | INFO    | mlp    epoch  6/15 | train loss 0.3501 acc  84.00% | val loss 0.4082 acc  82.50% | 0.2s
+16:25:05 | INFO    | mlp    epoch  7/15 | train loss 0.3411 acc  85.00% | val loss 0.3499 acc  85.00% | 0.2s
+16:25:05 | INFO    | mlp    epoch  8/15 | train loss 0.3067 acc  87.50% | val loss 0.3364 acc  85.50% | 0.2s
+16:25:05 | INFO    | mlp    epoch  9/15 | train loss 0.2899 acc  88.80% | val loss 0.3330 acc  86.50% | 0.2s
+16:25:05 | INFO    | mlp    epoch 10/15 | train loss 0.2704 acc  89.50% | val loss 0.3420 acc  85.50% | 0.2s
+16:25:05 | INFO    | mlp    epoch 11/15 | train loss 0.2388 acc  91.40% | val loss 0.5146 acc  75.00% | 0.2s
+16:25:06 | INFO    | mlp    epoch 12/15 | train loss 0.2408 acc  90.00% | val loss 0.3345 acc  86.50% | 0.2s
+16:25:06 | INFO    | mlp    epoch 13/15 | train loss 0.2264 acc  91.80% | val loss 0.3385 acc  86.00% | 0.2s
+16:25:06 | INFO    | mlp    epoch 14/15 | train loss 0.2120 acc  92.50% | val loss 0.3593 acc  86.00% | 0.2s
+16:25:06 | INFO    | mlp    epoch 15/15 | train loss 0.2085 acc  92.80% | val loss 0.3477 acc  86.00% | 0.2s
+16:25:06 | INFO    | mlp | test accuracy 83.90% | macro-F1 0.8386 | 2.8s
+16:25:06 | INFO    | seed 1 | fashion_mnist | classes ['T-shirt/top', 'Shirt'] | train 1000 / val 200 / test 2000
+16:25:06 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 4, 'head': 76, 'total': 9712}
+16:25:07 | INFO    | hybrid epoch  1/15 | train loss 0.6980 acc  59.00% | val loss 0.6347 acc  74.00% | 0.6s
+16:25:08 | INFO    | hybrid epoch  2/15 | train loss 0.5438 acc  72.70% | val loss 0.5170 acc  76.00% | 0.7s
+16:25:08 | INFO    | hybrid epoch  3/15 | train loss 0.5038 acc  76.20% | val loss 0.4321 acc  80.00% | 0.7s
+16:25:09 | INFO    | hybrid epoch  4/15 | train loss 0.4667 acc  78.00% | val loss 0.4346 acc  80.50% | 0.6s
+16:25:10 | INFO    | hybrid epoch  5/15 | train loss 0.4390 acc  78.70% | val loss 0.7978 acc  57.00% | 0.6s
+16:25:10 | INFO    | hybrid epoch  6/15 | train loss 0.4007 acc  81.60% | val loss 0.7174 acc  64.50% | 0.7s
+16:25:11 | INFO    | hybrid epoch  7/15 | train loss 0.4124 acc  81.70% | val loss 0.4507 acc  79.50% | 0.6s
+16:25:11 | INFO    | hybrid epoch  8/15 | train loss 0.3788 acc  84.20% | val loss 0.3378 acc  85.50% | 0.6s
+16:25:12 | INFO    | hybrid epoch  9/15 | train loss 0.3360 acc  85.80% | val loss 0.3121 acc  88.00% | 0.6s
+16:25:13 | INFO    | hybrid epoch 10/15 | train loss 0.3353 acc  85.50% | val loss 0.4086 acc  81.00% | 0.6s
+16:25:13 | INFO    | hybrid epoch 11/15 | train loss 0.3121 acc  86.80% | val loss 0.3321 acc  84.50% | 0.6s
+16:25:14 | INFO    | hybrid epoch 12/15 | train loss 0.3019 acc  87.70% | val loss 0.3629 acc  84.00% | 0.6s
+16:25:15 | INFO    | hybrid epoch 13/15 | train loss 0.2746 acc  88.20% | val loss 0.3707 acc  84.00% | 0.6s
+16:25:15 | INFO    | hybrid epoch 14/15 | train loss 0.2812 acc  89.00% | val loss 0.3347 acc  85.00% | 0.6s
+16:25:16 | INFO    | hybrid epoch 15/15 | train loss 0.3062 acc  87.10% | val loss 0.3181 acc  85.50% | 0.7s
+16:25:28 | INFO    | probe | MLP on frozen features 83.35% | logistic regression 83.25%
+16:25:28 | INFO    | hybrid | test accuracy 82.15% | macro-F1 0.8214 | 9.7s
+16:25:28 | INFO    | cnn | parameters {'feature_extractor': 9496, 'head': 66, 'total': 9562}
+16:25:28 | INFO    | cnn    epoch  1/15 | train loss 0.5410 acc  73.20% | val loss 0.4575 acc  81.50% | 0.2s
+16:25:28 | INFO    | cnn    epoch  2/15 | train loss 0.4293 acc  80.30% | val loss 0.3571 acc  84.00% | 0.1s
+16:25:28 | INFO    | cnn    epoch  3/15 | train loss 0.3808 acc  80.90% | val loss 0.3543 acc  84.50% | 0.1s
+16:25:28 | INFO    | cnn    epoch  4/15 | train loss 0.3725 acc  82.30% | val loss 0.3331 acc  86.50% | 0.1s
+16:25:29 | INFO    | cnn    epoch  5/15 | train loss 0.3582 acc  81.60% | val loss 0.3195 acc  83.00% | 0.1s
+16:25:29 | INFO    | cnn    epoch  6/15 | train loss 0.3129 acc  85.10% | val loss 0.3773 acc  80.00% | 0.1s
+16:25:29 | INFO    | cnn    epoch  7/15 | train loss 0.3188 acc  85.90% | val loss 0.3016 acc  83.50% | 0.1s
+16:25:29 | INFO    | cnn    epoch  8/15 | train loss 0.2764 acc  87.30% | val loss 0.3389 acc  83.50% | 0.1s
+16:25:29 | INFO    | cnn    epoch  9/15 | train loss 0.2813 acc  87.30% | val loss 0.3395 acc  82.00% | 0.2s
+16:25:29 | INFO    | cnn    epoch 10/15 | train loss 0.2334 acc  89.20% | val loss 0.3116 acc  85.50% | 0.1s
+16:25:30 | INFO    | cnn    epoch 11/15 | train loss 0.2349 acc  89.50% | val loss 0.3321 acc  82.00% | 0.1s
+16:25:30 | INFO    | cnn    epoch 12/15 | train loss 0.2065 acc  91.10% | val loss 0.3572 acc  84.50% | 0.1s
+16:25:30 | INFO    | cnn    epoch 13/15 | train loss 0.2033 acc  91.60% | val loss 0.3343 acc  86.00% | 0.1s
+16:25:30 | INFO    | cnn    epoch 14/15 | train loss 0.1816 acc  92.80% | val loss 0.3350 acc  87.50% | 0.1s
+16:25:30 | INFO    | cnn    epoch 15/15 | train loss 0.1836 acc  93.30% | val loss 0.3392 acc  86.00% | 0.1s
+16:25:30 | INFO    | cnn | test accuracy 84.25% | macro-F1 0.8425 | 2.2s
+16:25:30 | INFO    | mlp | parameters {'feature_extractor': 9636, 'head': 79, 'total': 9715}
+16:25:30 | INFO    | mlp    epoch  1/15 | train loss 0.5062 acc  76.30% | val loss 0.5407 acc  76.00% | 0.2s
+16:25:30 | INFO    | mlp    epoch  2/15 | train loss 0.4146 acc  81.00% | val loss 0.4634 acc  77.50% | 0.2s
+16:25:31 | INFO    | mlp    epoch  3/15 | train loss 0.3921 acc  82.30% | val loss 0.4780 acc  78.50% | 0.2s
+16:25:31 | INFO    | mlp    epoch  4/15 | train loss 0.3724 acc  83.70% | val loss 0.5692 acc  73.50% | 0.2s
+16:25:31 | INFO    | mlp    epoch  5/15 | train loss 0.3343 acc  84.00% | val loss 0.4768 acc  75.00% | 0.2s
+16:25:31 | INFO    | mlp    epoch  6/15 | train loss 0.3208 acc  86.00% | val loss 0.5059 acc  75.00% | 0.2s
+16:25:31 | INFO    | mlp    epoch  7/15 | train loss 0.3492 acc  84.60% | val loss 0.4508 acc  80.50% | 0.2s
+16:25:31 | INFO    | mlp    epoch  8/15 | train loss 0.3055 acc  86.40% | val loss 0.4287 acc  79.00% | 0.2s
+16:25:32 | INFO    | mlp    epoch  9/15 | train loss 0.2686 acc  88.70% | val loss 0.3347 acc  84.00% | 0.2s
+16:25:32 | INFO    | mlp    epoch 10/15 | train loss 0.2651 acc  88.80% | val loss 0.3305 acc  88.50% | 0.2s
+16:25:32 | INFO    | mlp    epoch 11/15 | train loss 0.2384 acc  90.20% | val loss 0.3358 acc  85.50% | 0.1s
+16:25:32 | INFO    | mlp    epoch 12/15 | train loss 0.2289 acc  89.90% | val loss 0.3521 acc  85.50% | 0.2s
+16:25:32 | INFO    | mlp    epoch 13/15 | train loss 0.2129 acc  91.60% | val loss 0.3192 acc  88.00% | 0.1s
+16:25:32 | INFO    | mlp    epoch 14/15 | train loss 0.2016 acc  92.50% | val loss 0.3411 acc  85.00% | 0.1s
+16:25:33 | INFO    | mlp    epoch 15/15 | train loss 0.1878 acc  92.20% | val loss 0.3451 acc  84.50% | 0.1s
+16:25:33 | INFO    | mlp | test accuracy 82.15% | macro-F1 0.8207 | 2.3s
+16:25:33 | INFO    | seed 2 | fashion_mnist | classes ['T-shirt/top', 'Shirt'] | train 1000 / val 200 / test 2000
+16:25:33 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 4, 'head': 76, 'total': 9712}
+16:25:33 | INFO    | hybrid epoch  1/15 | train loss 0.6956 acc  58.60% | val loss 0.6796 acc  57.50% | 0.6s
+16:25:34 | INFO    | hybrid epoch  2/15 | train loss 0.5536 acc  72.10% | val loss 0.5418 acc  75.50% | 0.6s
+16:25:34 | INFO    | hybrid epoch  3/15 | train loss 0.5034 acc  78.20% | val loss 0.4881 acc  78.00% | 0.6s
+16:25:35 | INFO    | hybrid epoch  4/15 | train loss 0.4395 acc  81.30% | val loss 0.4310 acc  80.50% | 0.6s
+16:25:36 | INFO    | hybrid epoch  5/15 | train loss 0.4443 acc  80.90% | val loss 0.4350 acc  80.00% | 0.6s
+16:25:36 | INFO    | hybrid epoch  6/15 | train loss 0.4123 acc  82.90% | val loss 0.4680 acc  79.50% | 0.6s
+16:25:37 | INFO    | hybrid epoch  7/15 | train loss 0.4166 acc  81.30% | val loss 0.4072 acc  82.50% | 0.6s
+16:25:37 | INFO    | hybrid epoch  8/15 | train loss 0.3679 acc  84.20% | val loss 0.3745 acc  82.50% | 0.6s
+16:25:38 | INFO    | hybrid epoch  9/15 | train loss 0.3721 acc  83.80% | val loss 0.3784 acc  81.50% | 0.6s
+16:25:39 | INFO    | hybrid epoch 10/15 | train loss 0.3482 acc  84.30% | val loss 0.3925 acc  84.00% | 0.7s
+16:25:39 | INFO    | hybrid epoch 11/15 | train loss 0.3377 acc  85.00% | val loss 0.3510 acc  84.50% | 0.6s
+16:25:40 | INFO    | hybrid epoch 12/15 | train loss 0.3063 acc  86.40% | val loss 0.3511 acc  85.00% | 0.6s
+16:25:40 | INFO    | hybrid epoch 13/15 | train loss 0.2910 acc  88.20% | val loss 0.3502 acc  83.00% | 0.6s
+16:25:41 | INFO    | hybrid epoch 14/15 | train loss 0.3000 acc  86.70% | val loss 0.3400 acc  85.50% | 0.6s
+16:25:41 | INFO    | hybrid epoch 15/15 | train loss 0.2781 acc  88.70% | val loss 0.3355 acc  85.50% | 0.6s
+16:25:53 | INFO    | probe | MLP on frozen features 83.45% | logistic regression 84.75%
+16:25:53 | INFO    | hybrid | test accuracy 84.10% | macro-F1 0.8409 | 8.7s
+16:25:53 | INFO    | cnn | parameters {'feature_extractor': 9496, 'head': 66, 'total': 9562}
+16:25:53 | INFO    | cnn    epoch  1/15 | train loss 0.5902 acc  69.50% | val loss 0.6146 acc  71.50% | 0.2s
+16:25:53 | INFO    | cnn    epoch  2/15 | train loss 0.4507 acc  80.80% | val loss 0.3992 acc  82.50% | 0.2s
+16:25:54 | INFO    | cnn    epoch  3/15 | train loss 0.3943 acc  81.90% | val loss 0.4576 acc  80.50% | 0.2s
+16:25:54 | INFO    | cnn    epoch  4/15 | train loss 0.3862 acc  82.40% | val loss 0.3505 acc  83.50% | 0.2s
+16:25:54 | INFO    | cnn    epoch  5/15 | train loss 0.3304 acc  84.80% | val loss 0.3660 acc  80.50% | 0.2s
+16:25:54 | INFO    | cnn    epoch  6/15 | train loss 0.3200 acc  84.90% | val loss 0.3671 acc  84.50% | 0.3s
+16:25:54 | INFO    | cnn    epoch  7/15 | train loss 0.2967 acc  85.80% | val loss 0.3911 acc  81.00% | 0.3s
+16:25:55 | INFO    | cnn    epoch  8/15 | train loss 0.2867 acc  86.30% | val loss 0.3473 acc  82.50% | 0.2s
+16:25:55 | INFO    | cnn    epoch  9/15 | train loss 0.2763 acc  87.10% | val loss 0.3514 acc  83.50% | 0.2s
+16:25:55 | INFO    | cnn    epoch 10/15 | train loss 0.2645 acc  87.50% | val loss 0.3297 acc  83.50% | 0.2s
+16:25:55 | INFO    | cnn    epoch 11/15 | train loss 0.2402 acc  88.60% | val loss 0.3566 acc  82.50% | 0.2s
+16:25:55 | INFO    | cnn    epoch 12/15 | train loss 0.2405 acc  88.30% | val loss 0.3211 acc  85.50% | 0.2s
+16:25:56 | INFO    | cnn    epoch 13/15 | train loss 0.2221 acc  90.10% | val loss 0.3493 acc  82.50% | 0.2s
+16:25:56 | INFO    | cnn    epoch 14/15 | train loss 0.2183 acc  89.70% | val loss 0.3246 acc  84.50% | 0.2s
+16:25:56 | INFO    | cnn    epoch 15/15 | train loss 0.2113 acc  90.60% | val loss 0.3246 acc  84.50% | 0.2s
+16:25:56 | INFO    | cnn | test accuracy 84.65% | macro-F1 0.8463 | 2.8s
+16:25:56 | INFO    | mlp | parameters {'feature_extractor': 9636, 'head': 79, 'total': 9715}
+16:25:56 | INFO    | mlp    epoch  1/15 | train loss 0.4784 acc  78.50% | val loss 0.4000 acc  80.50% | 0.2s
+16:25:56 | INFO    | mlp    epoch  2/15 | train loss 0.4097 acc  82.10% | val loss 0.3762 acc  85.00% | 0.2s
+16:25:57 | INFO    | mlp    epoch  3/15 | train loss 0.3689 acc  84.10% | val loss 0.3664 acc  82.50% | 0.2s
+16:25:57 | INFO    | mlp    epoch  4/15 | train loss 0.3398 acc  84.80% | val loss 0.6206 acc  71.50% | 0.2s
+16:25:57 | INFO    | mlp    epoch  5/15 | train loss 0.3321 acc  86.00% | val loss 0.3637 acc  84.50% | 0.2s
+16:25:57 | INFO    | mlp    epoch  6/15 | train loss 0.3076 acc  86.20% | val loss 0.5074 acc  78.50% | 0.2s
+16:25:58 | INFO    | mlp    epoch  7/15 | train loss 0.3036 acc  86.20% | val loss 0.4244 acc  83.00% | 0.3s
+16:25:58 | INFO    | mlp    epoch  8/15 | train loss 0.2874 acc  87.60% | val loss 0.5599 acc  76.50% | 0.2s
+16:25:58 | INFO    | mlp    epoch  9/15 | train loss 0.2885 acc  87.40% | val loss 0.3805 acc  86.50% | 0.2s
+16:25:58 | INFO    | mlp    epoch 10/15 | train loss 0.2442 acc  90.40% | val loss 0.4260 acc  77.00% | 0.2s
+16:25:58 | INFO    | mlp    epoch 11/15 | train loss 0.2540 acc  88.40% | val loss 0.3799 acc  85.00% | 0.2s
+16:25:59 | INFO    | mlp    epoch 12/15 | train loss 0.2352 acc  88.30% | val loss 0.3771 acc  87.00% | 0.2s
+16:25:59 | INFO    | mlp    epoch 13/15 | train loss 0.2173 acc  89.50% | val loss 0.3655 acc  86.50% | 0.2s
+16:25:59 | INFO    | mlp    epoch 14/15 | train loss 0.2136 acc  89.80% | val loss 0.3627 acc  86.50% | 0.2s
+16:25:59 | INFO    | mlp    epoch 15/15 | train loss 0.2003 acc  90.10% | val loss 0.3612 acc  84.50% | 0.2s
+16:25:59 | INFO    | mlp | test accuracy 82.55% | macro-F1 0.8236 | 3.2s
+16:25:59 | INFO    | seed 3 | fashion_mnist | classes ['T-shirt/top', 'Shirt'] | train 1000 / val 200 / test 2000
+16:25:59 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 4, 'head': 76, 'total': 9712}
+16:26:00 | INFO    | hybrid epoch  1/15 | train loss 0.6932 acc  57.50% | val loss 0.5467 acc  73.50% | 0.7s
+16:26:01 | INFO    | hybrid epoch  2/15 | train loss 0.5893 acc  68.20% | val loss 0.4638 acc  81.00% | 0.7s
+16:26:02 | INFO    | hybrid epoch  3/15 | train loss 0.5268 acc  75.70% | val loss 0.4142 acc  84.00% | 0.8s
+16:26:02 | INFO    | hybrid epoch  4/15 | train loss 0.4711 acc  78.80% | val loss 0.3853 acc  81.50% | 0.7s
+16:26:03 | INFO    | hybrid epoch  5/15 | train loss 0.4646 acc  78.10% | val loss 0.3737 acc  84.00% | 0.7s
+16:26:04 | INFO    | hybrid epoch  6/15 | train loss 0.4413 acc  80.40% | val loss 0.3452 acc  86.00% | 0.7s
+16:26:04 | INFO    | hybrid epoch  7/15 | train loss 0.4049 acc  81.40% | val loss 0.3525 acc  84.50% | 0.7s
+16:26:05 | INFO    | hybrid epoch  8/15 | train loss 0.4043 acc  79.60% | val loss 0.3537 acc  84.50% | 0.7s
+16:26:06 | INFO    | hybrid epoch  9/15 | train loss 0.3906 acc  80.90% | val loss 0.3281 acc  82.50% | 0.7s
+16:26:07 | INFO    | hybrid epoch 10/15 | train loss 0.3634 acc  83.50% | val loss 0.3055 acc  84.50% | 0.7s
+16:26:07 | INFO    | hybrid epoch 11/15 | train loss 0.3492 acc  83.90% | val loss 0.3449 acc  82.50% | 0.7s
+16:26:08 | INFO    | hybrid epoch 12/15 | train loss 0.3306 acc  84.70% | val loss 0.3145 acc  84.00% | 0.7s
+16:26:09 | INFO    | hybrid epoch 13/15 | train loss 0.3201 acc  86.10% | val loss 0.3072 acc  85.50% | 0.7s
+16:26:09 | INFO    | hybrid epoch 14/15 | train loss 0.3234 acc  85.40% | val loss 0.3073 acc  84.50% | 0.7s
+16:26:10 | INFO    | hybrid epoch 15/15 | train loss 0.3108 acc  86.40% | val loss 0.3037 acc  85.00% | 0.7s
+16:26:24 | INFO    | probe | MLP on frozen features 80.35% | logistic regression 80.55%
+16:26:24 | INFO    | hybrid | test accuracy 79.90% | macro-F1 0.7959 | 10.9s
+16:26:24 | INFO    | cnn | parameters {'feature_extractor': 9496, 'head': 66, 'total': 9562}
+16:26:24 | INFO    | cnn    epoch  1/15 | train loss 0.6345 acc  64.60% | val loss 0.3960 acc  83.50% | 0.2s
+16:26:24 | INFO    | cnn    epoch  2/15 | train loss 0.4652 acc  78.70% | val loss 0.3948 acc  84.50% | 0.2s
+16:26:24 | INFO    | cnn    epoch  3/15 | train loss 0.4230 acc  81.50% | val loss 0.3848 acc  84.50% | 0.2s
+16:26:24 | INFO    | cnn    epoch  4/15 | train loss 0.4068 acc  80.30% | val loss 0.3640 acc  85.50% | 0.2s
+16:26:25 | INFO    | cnn    epoch  5/15 | train loss 0.3982 acc  80.50% | val loss 0.3374 acc  84.50% | 0.2s
+16:26:25 | INFO    | cnn    epoch  6/15 | train loss 0.3836 acc  80.40% | val loss 0.3412 acc  84.50% | 0.3s
+16:26:25 | INFO    | cnn    epoch  7/15 | train loss 0.3624 acc  83.20% | val loss 0.3306 acc  83.50% | 0.2s
+16:26:25 | INFO    | cnn    epoch  8/15 | train loss 0.3452 acc  83.30% | val loss 0.3098 acc  84.50% | 0.2s
+16:26:26 | INFO    | cnn    epoch  9/15 | train loss 0.3423 acc  84.20% | val loss 0.3131 acc  85.00% | 0.2s
+16:26:26 | INFO    | cnn    epoch 10/15 | train loss 0.3230 acc  84.40% | val loss 0.2996 acc  85.00% | 0.2s
+16:26:26 | INFO    | cnn    epoch 11/15 | train loss 0.3087 acc  84.70% | val loss 0.2924 acc  84.50% | 0.2s
+16:26:26 | INFO    | cnn    epoch 12/15 | train loss 0.2883 acc  86.70% | val loss 0.2908 acc  84.50% | 0.2s
+16:26:26 | INFO    | cnn    epoch 13/15 | train loss 0.2789 acc  87.30% | val loss 0.2814 acc  86.50% | 0.2s
+16:26:27 | INFO    | cnn    epoch 14/15 | train loss 0.2741 acc  87.10% | val loss 0.2856 acc  84.50% | 0.2s
+16:26:27 | INFO    | cnn    epoch 15/15 | train loss 0.2731 acc  88.30% | val loss 0.2809 acc  83.50% | 0.2s
+16:26:27 | INFO    | cnn | test accuracy 81.95% | macro-F1 0.8193 | 3.1s
+16:26:27 | INFO    | mlp | parameters {'feature_extractor': 9636, 'head': 79, 'total': 9715}
+16:26:27 | INFO    | mlp    epoch  1/15 | train loss 0.5195 acc  76.50% | val loss 0.3725 acc  83.50% | 0.2s
+16:26:27 | INFO    | mlp    epoch  2/15 | train loss 0.4517 acc  79.70% | val loss 0.3704 acc  84.50% | 0.2s
+16:26:27 | INFO    | mlp    epoch  3/15 | train loss 0.4135 acc  80.90% | val loss 0.3682 acc  82.50% | 0.3s
+16:26:28 | INFO    | mlp    epoch  4/15 | train loss 0.3996 acc  82.20% | val loss 0.3225 acc  85.50% | 0.2s
+16:26:28 | INFO    | mlp    epoch  5/15 | train loss 0.3616 acc  82.80% | val loss 0.3181 acc  85.50% | 0.2s
+16:26:28 | INFO    | mlp    epoch  6/15 | train loss 0.3615 acc  83.30% | val loss 0.3254 acc  83.50% | 0.2s
+16:26:28 | INFO    | mlp    epoch  7/15 | train loss 0.3464 acc  84.60% | val loss 0.3530 acc  82.50% | 0.2s
+16:26:29 | INFO    | mlp    epoch  8/15 | train loss 0.3469 acc  85.50% | val loss 0.3423 acc  84.50% | 0.2s
+16:26:29 | INFO    | mlp    epoch  9/15 | train loss 0.3107 acc  86.80% | val loss 0.3882 acc  83.50% | 0.2s
+16:26:29 | INFO    | mlp    epoch 10/15 | train loss 0.2912 acc  88.00% | val loss 0.3171 acc  85.00% | 0.2s
+16:26:29 | INFO    | mlp    epoch 11/15 | train loss 0.2722 acc  89.10% | val loss 0.2784 acc  89.00% | 0.2s
+16:26:30 | INFO    | mlp    epoch 12/15 | train loss 0.2423 acc  90.20% | val loss 0.2933 acc  88.00% | 0.2s
+16:26:30 | INFO    | mlp    epoch 13/15 | train loss 0.2349 acc  90.20% | val loss 0.3037 acc  85.50% | 0.2s
+16:26:30 | INFO    | mlp    epoch 14/15 | train loss 0.2133 acc  91.80% | val loss 0.2819 acc  86.50% | 0.2s
+16:26:30 | INFO    | mlp    epoch 15/15 | train loss 0.2008 acc  92.00% | val loss 0.2878 acc  86.50% | 0.2s
+16:26:30 | INFO    | mlp | test accuracy 84.10% | macro-F1 0.8408 | 3.3s
+16:26:30 | INFO    | seed 4 | fashion_mnist | classes ['T-shirt/top', 'Shirt'] | train 1000 / val 200 / test 2000
+16:26:30 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 4, 'head': 76, 'total': 9712}
+16:26:31 | INFO    | hybrid epoch  1/15 | train loss 0.7205 acc  52.80% | val loss 0.6694 acc  54.00% | 0.8s
+16:26:32 | INFO    | hybrid epoch  2/15 | train loss 0.6513 acc  62.50% | val loss 0.5704 acc  73.50% | 0.8s
+16:26:33 | INFO    | hybrid epoch  3/15 | train loss 0.5967 acc  67.60% | val loss 0.6497 acc  66.00% | 0.7s
+16:26:33 | INFO    | hybrid epoch  4/15 | train loss 0.5093 acc  77.00% | val loss 0.4578 acc  79.00% | 0.7s
+16:26:34 | INFO    | hybrid epoch  5/15 | train loss 0.4648 acc  79.20% | val loss 0.4181 acc  82.50% | 0.7s
+16:26:35 | INFO    | hybrid epoch  6/15 | train loss 0.4303 acc  81.00% | val loss 0.4319 acc  80.50% | 0.6s
+16:26:35 | INFO    | hybrid epoch  7/15 | train loss 0.4068 acc  82.30% | val loss 0.4189 acc  80.50% | 0.6s
+16:26:36 | INFO    | hybrid epoch  8/15 | train loss 0.3800 acc  83.90% | val loss 0.4117 acc  82.00% | 0.6s
+16:26:36 | INFO    | hybrid epoch  9/15 | train loss 0.3769 acc  83.40% | val loss 0.4009 acc  84.00% | 0.6s
+16:26:37 | INFO    | hybrid epoch 10/15 | train loss 0.3614 acc  83.60% | val loss 0.3771 acc  83.00% | 0.6s
+16:26:37 | INFO    | hybrid epoch 11/15 | train loss 0.3229 acc  85.70% | val loss 0.3524 acc  83.50% | 0.6s
+16:26:38 | INFO    | hybrid epoch 12/15 | train loss 0.3186 acc  86.80% | val loss 0.3575 acc  83.00% | 0.6s
+16:26:38 | INFO    | hybrid epoch 13/15 | train loss 0.3236 acc  86.50% | val loss 0.3505 acc  84.00% | 0.6s
+16:26:39 | INFO    | hybrid epoch 14/15 | train loss 0.3130 acc  86.70% | val loss 0.3622 acc  83.00% | 0.6s
+16:26:40 | INFO    | hybrid epoch 15/15 | train loss 0.2984 acc  88.30% | val loss 0.3559 acc  83.00% | 0.6s
+16:26:50 | INFO    | probe | MLP on frozen features 83.15% | logistic regression 83.65%
+16:26:50 | INFO    | hybrid | test accuracy 82.95% | macro-F1 0.8294 | 9.3s
+16:26:50 | INFO    | cnn | parameters {'feature_extractor': 9496, 'head': 66, 'total': 9562}
+16:26:50 | INFO    | cnn    epoch  1/15 | train loss 0.5676 acc  70.20% | val loss 0.4225 acc  80.00% | 0.1s
+16:26:50 | INFO    | cnn    epoch  2/15 | train loss 0.4147 acc  81.40% | val loss 0.3931 acc  81.50% | 0.1s
+16:26:50 | INFO    | cnn    epoch  3/15 | train loss 0.3991 acc  82.00% | val loss 0.3735 acc  82.50% | 0.1s
+16:26:51 | INFO    | cnn    epoch  4/15 | train loss 0.3719 acc  83.70% | val loss 0.3872 acc  80.50% | 0.1s
+16:26:51 | INFO    | cnn    epoch  5/15 | train loss 0.3588 acc  83.70% | val loss 0.3794 acc  82.50% | 0.1s
+16:26:51 | INFO    | cnn    epoch  6/15 | train loss 0.3585 acc  82.80% | val loss 0.3488 acc  82.50% | 0.1s
+16:26:51 | INFO    | cnn    epoch  7/15 | train loss 0.3277 acc  84.40% | val loss 0.3448 acc  83.00% | 0.1s
+16:26:51 | INFO    | cnn    epoch  8/15 | train loss 0.3079 acc  85.50% | val loss 0.3364 acc  81.00% | 0.1s
+16:26:51 | INFO    | cnn    epoch  9/15 | train loss 0.2822 acc  87.00% | val loss 0.3390 acc  81.50% | 0.2s
+16:26:52 | INFO    | cnn    epoch 10/15 | train loss 0.2732 acc  88.60% | val loss 0.3871 acc  82.50% | 0.1s
+16:26:52 | INFO    | cnn    epoch 11/15 | train loss 0.2693 acc  87.20% | val loss 0.3395 acc  81.00% | 0.1s
+16:26:52 | INFO    | cnn    epoch 12/15 | train loss 0.2576 acc  88.70% | val loss 0.3526 acc  80.00% | 0.1s
+16:26:52 | INFO    | cnn    epoch 13/15 | train loss 0.2403 acc  89.70% | val loss 0.3436 acc  83.50% | 0.1s
+16:26:52 | INFO    | cnn    epoch 14/15 | train loss 0.2279 acc  90.10% | val loss 0.3430 acc  83.50% | 0.1s
+16:26:52 | INFO    | cnn    epoch 15/15 | train loss 0.2326 acc  90.00% | val loss 0.3437 acc  83.50% | 0.1s
+16:26:52 | INFO    | cnn | test accuracy 83.30% | macro-F1 0.8329 | 2.1s
+16:26:52 | INFO    | mlp | parameters {'feature_extractor': 9636, 'head': 79, 'total': 9715}
+16:26:52 | INFO    | mlp    epoch  1/15 | train loss 0.4957 acc  77.10% | val loss 0.5865 acc  75.50% | 0.1s
+16:26:53 | INFO    | mlp    epoch  2/15 | train loss 0.4157 acc  81.90% | val loss 0.3914 acc  81.50% | 0.1s
+16:26:53 | INFO    | mlp    epoch  3/15 | train loss 0.3951 acc  82.70% | val loss 0.4047 acc  82.50% | 0.1s
+16:26:53 | INFO    | mlp    epoch  4/15 | train loss 0.3667 acc  84.20% | val loss 0.3340 acc  84.50% | 0.1s
+16:26:53 | INFO    | mlp    epoch  5/15 | train loss 0.3558 acc  83.50% | val loss 0.3779 acc  82.50% | 0.1s
+16:26:53 | INFO    | mlp    epoch  6/15 | train loss 0.3317 acc  85.50% | val loss 0.5047 acc  77.50% | 0.1s
+16:26:53 | INFO    | mlp    epoch  7/15 | train loss 0.3706 acc  84.10% | val loss 0.3506 acc  84.00% | 0.1s
+16:26:53 | INFO    | mlp    epoch  8/15 | train loss 0.2890 acc  87.30% | val loss 0.3257 acc  82.50% | 0.2s
+16:26:54 | INFO    | mlp    epoch  9/15 | train loss 0.2838 acc  87.10% | val loss 0.3173 acc  86.00% | 0.1s
+16:26:54 | INFO    | mlp    epoch 10/15 | train loss 0.2781 acc  88.80% | val loss 0.3220 acc  85.50% | 0.1s
+16:26:54 | INFO    | mlp    epoch 11/15 | train loss 0.2422 acc  90.30% | val loss 0.3051 acc  85.00% | 0.1s
+16:26:54 | INFO    | mlp    epoch 12/15 | train loss 0.2155 acc  91.10% | val loss 0.2998 acc  86.00% | 0.1s
+16:26:54 | INFO    | mlp    epoch 13/15 | train loss 0.1995 acc  92.50% | val loss 0.3186 acc  86.00% | 0.2s
+16:26:54 | INFO    | mlp    epoch 14/15 | train loss 0.1976 acc  92.10% | val loss 0.2997 acc  87.00% | 0.1s
+16:26:54 | INFO    | mlp    epoch 15/15 | train loss 0.1906 acc  92.20% | val loss 0.3060 acc  87.00% | 0.1s
+16:26:55 | INFO    | mlp | test accuracy 83.40% | macro-F1 0.8340 | 2.2s
+16:26:55 | INFO    | summary
+### Fashion-MNIST · T-shirt/top vs Shirt — T-shirt/top, Shirt
+
+| Model | Test accuracy (%) | Macro-F1 | Total params | Head params | s / epoch |
+|---|---|---|---|---|---|
+| Hybrid CNN → VQC | 82.28 ± 1.54 | 0.8220 | 9,712 | 76 | 0.63 |
+| Classical CNN | 83.81 ± 1.20 | 0.8379 | 9,562 | 66 | 0.17 |
+| CNN → MLP (bottleneck) | 83.22 ± 0.85 | 0.8315 | 9,715 | 79 | 0.19 |
+| MLP probe (frozen hybrid features) | 82.49 ± 1.30 | — | — | 79 | — |
+
+Logistic regression on the same frozen 4-D hybrid features: 83.13 ± 1.55%.
+
+Mean ± sample std over 5 seed(s).
+

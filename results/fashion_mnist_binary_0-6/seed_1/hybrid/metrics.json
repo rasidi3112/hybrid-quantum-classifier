@@ -1,0 +1,109 @@
+{
+  "val_accuracy": 0.88,
+  "test_accuracy": 0.8215,
+  "test_loss": 0.3858373165130615,
+  "macro_f1": 0.821409588604231,
+  "best_epoch": 9,
+  "train_time_s": 9.70999945900985,
+  "mean_epoch_time_s": 0.6471132611409606,
+  "params": {
+    "feature_extractor": 9636,
+    "quantum_circuit": 72,
+    "output_scaling": 4,
+    "head": 76,
+    "total": 9712
+  },
+  "confusion_matrix": [
+    [
+      799,
+      201
+    ],
+    [
+      156,
+      844
+    ]
+  ],
+  "circuit": {
+    "n_qubits": 4,
+    "n_layers": 6,
+    "ansatz": "strongly_entangling",
+    "data_reuploading": false,
+    "encoding_layers": 1,
+    "measured_qubits": 2,
+    "trainable_circuit_parameters": 72,
+    "device": "default.qubit",
+    "diff_method": "backprop",
+    "noise_prob": 0.0,
+    "shots": null
+  },
+  "noise_robustness": [
+    {
+      "noise_prob": 0.0,
+      "accuracy": 0.8215,
+      "loss": 0.3858373165130615
+    },
+    {
+      "noise_prob": 0.005,
+      "accuracy": 0.8215,
+      "loss": 0.38541921973228455
+    },
+    {
+      "noise_prob": 0.01,
+      "accuracy": 0.8205,
+      "loss": 0.3875621259212494
+    },
+    {
+      "noise_prob": 0.02,
+      "accuracy": 0.821,
+      "loss": 0.3985695242881775
+    },
+    {
+      "noise_prob": 0.05,
+      "accuracy": 0.8155,
+      "loss": 0.4656686782836914
+    },
+    {
+      "noise_prob": 0.1,
+      "accuracy": 0.792,
+      "loss": 0.586864709854126
+    }
+  ],
+  "shot_robustness": [
+    {
+      "noise_prob": 0.0,
+      "shots": 10,
+      "accuracy": 0.809,
+      "loss": 0.4163890480995178
+    },
+    {
+      "noise_prob": 0.0,
+      "shots": 100,
+      "accuracy": 0.821,
+      "loss": 0.39101070165634155
+    },
+    {
+      "noise_prob": 0.0,
+      "shots": 1000,
+      "accuracy": 0.824,
+      "loss": 0.38504132628440857
+    },
+    {
+      "noise_prob": 0.05,
+      "shots": 10,
+      "accuracy": 0.7205,
+      "loss": 0.5441329479217529
+    },
+    {
+      "noise_prob": 0.05,
+      "shots": 100,
+      "accuracy": 0.807,
+      "loss": 0.4769130349159241
+    },
+    {
+      "noise_prob": 0.05,
+      "shots": 1000,
+      "accuracy": 0.8165,
+      "loss": 0.466578871011734
+    }
+  ]
+}

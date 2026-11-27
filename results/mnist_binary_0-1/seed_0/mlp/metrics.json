@@ -1,0 +1,24 @@
+{
+  "val_accuracy": 1.0,
+  "test_accuracy": 0.9985815602836879,
+  "test_loss": 0.0018704766407608986,
+  "macro_f1": 0.9985738012344205,
+  "best_epoch": 15,
+  "train_time_s": 2.246497374988394,
+  "mean_epoch_time_s": 0.14948903019928064,
+  "params": {
+    "feature_extractor": 9636,
+    "head": 79,
+    "total": 9715
+  },
+  "confusion_matrix": [
+    [
+      978,
+      2
+    ],
+    [
+      1,
+      1134
+    ]
+  ]
+}

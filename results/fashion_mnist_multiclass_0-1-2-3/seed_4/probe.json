@@ -1,0 +1,8 @@
+{
+  "test_accuracy": 0.940500020980835,
+  "linear_test_accuracy": 0.9415,
+  "params": {
+    "head": 76
+  },
+  "hidden_dim": 8
+}
