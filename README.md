@@ -10,6 +10,7 @@
 ![PennyLane](https://img.shields.io/badge/PennyLane-0.43%2B-00B4D8)
 ![Qubits](https://img.shields.io/badge/qubits-4-6250d6)
 ![Quantum advantage](https://img.shields.io/badge/quantum%20advantage-not%20claimed-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 </div>
 
@@ -39,6 +40,7 @@
 11. [Repository structure](#11-repository-structure)
 12. [Extending the project](#12-extending-the-project)
 13. [References](#13-references)
+14. [License](#14-license)
 
 ---
 
@@ -446,6 +448,7 @@ bash scripts/reproduce.sh
 ```
 hybrid-quantum-classifier/
 ├── README.md
+├── LICENSE
 ├── requirements.txt
 ├── pytest.ini
 ├── scripts/
@@ -516,3 +519,7 @@ hybrid-quantum-classifier/
 25. Y. LeCun, L. Bottou, Y. Bengio, P. Haffner. *Gradient-based learning applied to document recognition.* Proc. IEEE **86**(11), 2278–2324 (1998).
 26. H. Xiao, K. Rasul, R. Vollgraf. *Fashion-MNIST: a novel image dataset for benchmarking machine learning algorithms.* arXiv:1708.07747 (2017). [arXiv](https://arxiv.org/abs/1708.07747)
 27. H.-Y. Huang et al. *Quantum advantage in learning from experiments.* Science **376**, 1182–1186 (2022). [doi:10.1126/science.abn7293](https://doi.org/10.1126/science.abn7293)
+
+## 14. License
+
+Released under the [MIT License](LICENSE).
