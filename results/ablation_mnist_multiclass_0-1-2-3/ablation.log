@@ -1,0 +1,880 @@
+16:02:39 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:02:39 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 12, 'output_scaling': 8, 'head': 20, 'total': 9656}
+16:02:40 | INFO    | hybrid epoch  1/15 | train loss 1.2427 acc  42.10% | val loss 1.1214 acc  47.50% | 0.6s
+16:02:41 | INFO    | hybrid epoch  2/15 | train loss 1.0014 acc  53.20% | val loss 0.8739 acc  64.50% | 0.7s
+16:02:41 | INFO    | hybrid epoch  3/15 | train loss 0.8525 acc  62.50% | val loss 0.7535 acc  72.75% | 0.6s
+16:02:42 | INFO    | hybrid epoch  4/15 | train loss 0.6769 acc  75.75% | val loss 0.6443 acc  78.25% | 0.6s
+16:02:43 | INFO    | hybrid epoch  5/15 | train loss 0.5192 acc  83.85% | val loss 0.7774 acc  64.75% | 0.6s
+16:02:43 | INFO    | hybrid epoch  6/15 | train loss 0.4491 acc  86.45% | val loss 0.3914 acc  90.25% | 0.6s
+16:02:44 | INFO    | hybrid epoch  7/15 | train loss 0.4525 acc  85.60% | val loss 0.4200 acc  87.75% | 0.6s
+16:02:44 | INFO    | hybrid epoch  8/15 | train loss 0.3724 acc  89.00% | val loss 0.4422 acc  87.25% | 0.6s
+16:02:45 | INFO    | hybrid epoch  9/15 | train loss 0.3641 acc  89.25% | val loss 0.3041 acc  90.00% | 0.6s
+16:02:45 | INFO    | hybrid epoch 10/15 | train loss 0.3242 acc  90.90% | val loss 0.2581 acc  93.50% | 0.5s
+16:02:46 | INFO    | hybrid epoch 11/15 | train loss 0.2806 acc  92.20% | val loss 0.2098 acc  94.50% | 0.6s
+16:02:46 | INFO    | hybrid epoch 12/15 | train loss 0.3266 acc  89.50% | val loss 0.2403 acc  93.25% | 0.6s
+16:02:47 | INFO    | hybrid epoch 13/15 | train loss 0.2938 acc  91.20% | val loss 0.1798 acc  95.75% | 0.5s
+16:02:48 | INFO    | hybrid epoch 14/15 | train loss 0.2949 acc  91.70% | val loss 0.1804 acc  95.50% | 0.6s
+16:02:48 | INFO    | hybrid epoch 15/15 | train loss 0.2634 acc  92.90% | val loss 0.2670 acc  93.50% | 0.6s
+16:02:48 | INFO    | hybrid | test accuracy 97.43% | macro-F1 0.9740 | 8.7s
+16:02:49 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:02:49 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 12, 'output_scaling': 8, 'head': 20, 'total': 9656}
+16:02:49 | INFO    | hybrid epoch  1/15 | train loss 1.2306 acc  42.25% | val loss 1.1376 acc  43.00% | 0.6s
+16:02:50 | INFO    | hybrid epoch  2/15 | train loss 0.9107 acc  58.30% | val loss 1.0723 acc  41.25% | 0.7s
+16:02:50 | INFO    | hybrid epoch  3/15 | train loss 0.7515 acc  65.90% | val loss 0.8277 acc  56.50% | 0.6s
+16:02:51 | INFO    | hybrid epoch  4/15 | train loss 0.6180 acc  72.15% | val loss 0.7158 acc  65.25% | 0.6s
+16:02:52 | INFO    | hybrid epoch  5/15 | train loss 0.5878 acc  75.05% | val loss 0.7422 acc  67.75% | 0.6s
+16:02:52 | INFO    | hybrid epoch  6/15 | train loss 0.5426 acc  81.95% | val loss 0.3972 acc  87.25% | 0.6s
+16:02:53 | INFO    | hybrid epoch  7/15 | train loss 0.4979 acc  82.35% | val loss 0.4471 acc  87.00% | 0.6s
+16:02:54 | INFO    | hybrid epoch  8/15 | train loss 0.4841 acc  86.05% | val loss 0.3850 acc  81.75% | 0.9s
+16:02:54 | INFO    | hybrid epoch  9/15 | train loss 0.4210 acc  87.15% | val loss 0.4851 acc  86.50% | 0.9s
+16:02:55 | INFO    | hybrid epoch 10/15 | train loss 0.4179 acc  88.00% | val loss 0.3013 acc  93.50% | 0.6s
+16:02:56 | INFO    | hybrid epoch 11/15 | train loss 0.3919 acc  88.45% | val loss 0.3744 acc  91.50% | 0.6s
+16:02:56 | INFO    | hybrid epoch 12/15 | train loss 0.4039 acc  88.25% | val loss 0.3593 acc  92.00% | 0.6s
+16:02:57 | INFO    | hybrid epoch 13/15 | train loss 0.3724 acc  90.15% | val loss 0.4862 acc  87.00% | 0.6s
+16:02:57 | INFO    | hybrid epoch 14/15 | train loss 0.3844 acc  89.90% | val loss 0.4099 acc  90.25% | 0.6s
+16:02:58 | INFO    | hybrid epoch 15/15 | train loss 0.3522 acc  91.60% | val loss 0.3788 acc  91.50% | 0.6s
+16:02:58 | INFO    | hybrid | test accuracy 96.66% | macro-F1 0.9662 | 9.3s
+16:02:58 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:02:58 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 12, 'output_scaling': 8, 'head': 20, 'total': 9656}
+16:02:59 | INFO    | hybrid epoch  1/15 | train loss 1.2688 acc  41.70% | val loss 1.1220 acc  48.25% | 0.6s
+16:03:00 | INFO    | hybrid epoch  2/15 | train loss 0.9838 acc  55.45% | val loss 0.8928 acc  56.75% | 0.8s
+16:03:00 | INFO    | hybrid epoch  3/15 | train loss 0.8368 acc  62.70% | val loss 0.8077 acc  60.75% | 0.6s
+16:03:01 | INFO    | hybrid epoch  4/15 | train loss 0.7457 acc  70.00% | val loss 1.0166 acc  51.00% | 0.6s
+16:03:01 | INFO    | hybrid epoch  5/15 | train loss 0.6604 acc  75.30% | val loss 0.5809 acc  79.50% | 0.6s
+16:03:02 | INFO    | hybrid epoch  6/15 | train loss 0.5978 acc  79.85% | val loss 0.4416 acc  90.50% | 0.6s
+16:03:02 | INFO    | hybrid epoch  7/15 | train loss 0.5655 acc  81.05% | val loss 0.7478 acc  66.75% | 0.6s
+16:03:03 | INFO    | hybrid epoch  8/15 | train loss 0.4863 acc  84.45% | val loss 0.5023 acc  81.00% | 0.6s
+16:03:04 | INFO    | hybrid epoch  9/15 | train loss 0.4789 acc  84.35% | val loss 0.4250 acc  87.75% | 0.6s
+16:03:04 | INFO    | hybrid epoch 10/15 | train loss 0.4863 acc  84.95% | val loss 0.4225 acc  88.75% | 0.6s
+16:03:05 | INFO    | hybrid epoch 11/15 | train loss 0.4336 acc  87.95% | val loss 0.3137 acc  92.25% | 0.6s
+16:03:05 | INFO    | hybrid epoch 12/15 | train loss 0.4137 acc  88.20% | val loss 0.4189 acc  89.00% | 0.6s
+16:03:06 | INFO    | hybrid epoch 13/15 | train loss 0.4025 acc  88.30% | val loss 0.3363 acc  92.00% | 0.6s
+16:03:07 | INFO    | hybrid epoch 14/15 | train loss 0.4284 acc  86.40% | val loss 0.3313 acc  91.75% | 0.6s
+16:03:07 | INFO    | hybrid epoch 15/15 | train loss 0.4196 acc  86.95% | val loss 0.3263 acc  92.00% | 0.5s
+16:03:07 | INFO    | hybrid | test accuracy 92.23% | macro-F1 0.9212 | 8.9s
+16:03:07 | INFO    | ablation | SEL · L=1 · single enc. · 4 qubits       | val 93.83 ± 1.77 | test 95.44 ± 2.80
+16:03:07 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:03:07 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 24, 'output_scaling': 8, 'head': 32, 'total': 9668}
+16:03:08 | INFO    | hybrid epoch  1/15 | train loss 1.3773 acc  36.05% | val loss 1.1701 acc  57.25% | 0.8s
+16:03:09 | INFO    | hybrid epoch  2/15 | train loss 1.0390 acc  60.15% | val loss 0.9071 acc  63.25% | 0.8s
+16:03:10 | INFO    | hybrid epoch  3/15 | train loss 0.7313 acc  79.15% | val loss 0.6490 acc  82.50% | 0.7s
+16:03:10 | INFO    | hybrid epoch  4/15 | train loss 0.5645 acc  85.10% | val loss 0.6062 acc  80.75% | 0.7s
+16:03:11 | INFO    | hybrid epoch  5/15 | train loss 0.4652 acc  88.05% | val loss 0.3515 acc  92.75% | 0.7s
+16:03:12 | INFO    | hybrid epoch  6/15 | train loss 0.4338 acc  88.70% | val loss 0.2963 acc  94.75% | 0.7s
+16:03:12 | INFO    | hybrid epoch  7/15 | train loss 0.4033 acc  88.35% | val loss 0.3155 acc  94.25% | 0.7s
+16:03:13 | INFO    | hybrid epoch  8/15 | train loss 0.3183 acc  91.75% | val loss 0.2804 acc  92.75% | 0.7s
+16:03:14 | INFO    | hybrid epoch  9/15 | train loss 0.3005 acc  91.90% | val loss 0.2400 acc  94.50% | 0.7s
+16:03:14 | INFO    | hybrid epoch 10/15 | train loss 0.2810 acc  91.95% | val loss 0.2109 acc  94.50% | 0.7s
+16:03:15 | INFO    | hybrid epoch 11/15 | train loss 0.2578 acc  93.15% | val loss 0.1825 acc  95.75% | 0.7s
+16:03:16 | INFO    | hybrid epoch 12/15 | train loss 0.2404 acc  92.75% | val loss 0.2253 acc  94.00% | 0.7s
+16:03:17 | INFO    | hybrid epoch 13/15 | train loss 0.2472 acc  93.60% | val loss 0.1661 acc  95.50% | 0.9s
+16:03:18 | INFO    | hybrid epoch 14/15 | train loss 0.2197 acc  93.95% | val loss 0.1766 acc  95.25% | 1.0s
+16:03:19 | INFO    | hybrid epoch 15/15 | train loss 0.2220 acc  93.90% | val loss 0.1787 acc  95.00% | 0.8s
+16:03:19 | INFO    | hybrid | test accuracy 96.63% | macro-F1 0.9659 | 11.2s
+16:03:19 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:03:19 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 24, 'output_scaling': 8, 'head': 32, 'total': 9668}
+16:03:20 | INFO    | hybrid epoch  1/15 | train loss 1.1786 acc  48.00% | val loss 1.1818 acc  51.00% | 0.8s
+16:03:21 | INFO    | hybrid epoch  2/15 | train loss 0.7103 acc  66.80% | val loss 0.6651 acc  71.75% | 0.9s
+16:03:21 | INFO    | hybrid epoch  3/15 | train loss 0.6281 acc  70.40% | val loss 0.5601 acc  78.25% | 0.8s
+16:03:22 | INFO    | hybrid epoch  4/15 | train loss 0.5572 acc  76.15% | val loss 0.5113 acc  80.75% | 0.8s
+16:03:23 | INFO    | hybrid epoch  5/15 | train loss 0.5023 acc  82.85% | val loss 0.4400 acc  83.50% | 0.8s
+16:03:24 | INFO    | hybrid epoch  6/15 | train loss 0.3860 acc  88.95% | val loss 0.5110 acc  87.00% | 0.8s
+16:03:25 | INFO    | hybrid epoch  7/15 | train loss 0.3584 acc  88.55% | val loss 0.2485 acc  91.50% | 0.8s
+16:03:25 | INFO    | hybrid epoch  8/15 | train loss 0.2838 acc  92.00% | val loss 0.1997 acc  94.25% | 0.8s
+16:03:26 | INFO    | hybrid epoch  9/15 | train loss 0.2616 acc  93.15% | val loss 0.4179 acc  82.75% | 0.8s
+16:03:27 | INFO    | hybrid epoch 10/15 | train loss 0.2141 acc  94.65% | val loss 0.2874 acc  91.75% | 0.8s
+16:03:28 | INFO    | hybrid epoch 11/15 | train loss 0.2009 acc  95.05% | val loss 0.2537 acc  91.75% | 0.8s
+16:03:29 | INFO    | hybrid epoch 12/15 | train loss 0.2239 acc  93.75% | val loss 0.2597 acc  91.25% | 1.0s
+16:03:30 | INFO    | hybrid epoch 13/15 | train loss 0.1896 acc  95.45% | val loss 0.2098 acc  92.75% | 1.4s
+16:03:31 | INFO    | hybrid epoch 14/15 | train loss 0.1987 acc  95.00% | val loss 0.2003 acc  93.25% | 0.9s
+16:03:32 | INFO    | hybrid epoch 15/15 | train loss 0.1987 acc  94.85% | val loss 0.1807 acc  94.00% | 0.7s
+16:03:32 | INFO    | hybrid | test accuracy 96.39% | macro-F1 0.9634 | 12.8s
+16:03:32 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:03:32 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 24, 'output_scaling': 8, 'head': 32, 'total': 9668}
+16:03:33 | INFO    | hybrid epoch  1/15 | train loss 1.3203 acc  38.25% | val loss 0.9629 acc  59.50% | 0.7s
+16:03:33 | INFO    | hybrid epoch  2/15 | train loss 0.8755 acc  63.75% | val loss 0.6595 acc  73.50% | 0.7s
+16:03:34 | INFO    | hybrid epoch  3/15 | train loss 0.6841 acc  73.55% | val loss 0.7113 acc  78.75% | 0.7s
+16:03:35 | INFO    | hybrid epoch  4/15 | train loss 0.5454 acc  83.15% | val loss 0.3717 acc  91.25% | 0.7s
+16:03:36 | INFO    | hybrid epoch  5/15 | train loss 0.4599 acc  87.30% | val loss 0.5301 acc  82.50% | 0.7s
+16:03:36 | INFO    | hybrid epoch  6/15 | train loss 0.3847 acc  88.65% | val loss 0.2803 acc  91.75% | 0.7s
+16:03:37 | INFO    | hybrid epoch  7/15 | train loss 0.3192 acc  91.05% | val loss 0.2101 acc  95.00% | 0.7s
+16:03:38 | INFO    | hybrid epoch  8/15 | train loss 0.2734 acc  92.50% | val loss 0.2284 acc  94.25% | 0.8s
+16:03:39 | INFO    | hybrid epoch  9/15 | train loss 0.2341 acc  93.95% | val loss 0.2201 acc  94.25% | 0.7s
+16:03:39 | INFO    | hybrid epoch 10/15 | train loss 0.2479 acc  93.05% | val loss 0.1747 acc  95.50% | 0.7s
+16:03:40 | INFO    | hybrid epoch 11/15 | train loss 0.2154 acc  94.85% | val loss 0.1440 acc  95.75% | 0.7s
+16:03:41 | INFO    | hybrid epoch 12/15 | train loss 0.2192 acc  94.75% | val loss 0.1411 acc  96.50% | 0.7s
+16:03:41 | INFO    | hybrid epoch 13/15 | train loss 0.2115 acc  94.85% | val loss 0.1527 acc  96.25% | 0.7s
+16:03:42 | INFO    | hybrid epoch 14/15 | train loss 0.1993 acc  95.30% | val loss 0.1332 acc  97.00% | 0.7s
+16:03:43 | INFO    | hybrid epoch 15/15 | train loss 0.1918 acc  95.35% | val loss 0.1334 acc  97.00% | 0.7s
+16:03:43 | INFO    | hybrid | test accuracy 97.19% | macro-F1 0.9717 | 10.6s
+16:03:43 | INFO    | ablation | SEL · L=2 · single enc. · 4 qubits       | val 95.67 ± 1.38 | test 96.74 ± 0.41
+16:03:43 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:03:43 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 36, 'output_scaling': 8, 'head': 44, 'total': 9680}
+16:03:44 | INFO    | hybrid epoch  1/15 | train loss 1.2443 acc  42.30% | val loss 0.8808 acc  59.50% | 0.8s
+16:03:45 | INFO    | hybrid epoch  2/15 | train loss 0.7992 acc  63.35% | val loss 0.6175 acc  70.50% | 0.9s
+16:03:45 | INFO    | hybrid epoch  3/15 | train loss 0.4919 acc  85.10% | val loss 0.2533 acc  95.00% | 0.8s
+16:03:46 | INFO    | hybrid epoch  4/15 | train loss 0.2625 acc  94.00% | val loss 0.2176 acc  93.75% | 0.8s
+16:03:47 | INFO    | hybrid epoch  5/15 | train loss 0.1672 acc  95.60% | val loss 0.1653 acc  94.50% | 0.8s
+16:03:48 | INFO    | hybrid epoch  6/15 | train loss 0.1456 acc  96.10% | val loss 0.2650 acc  87.75% | 0.8s
+16:03:48 | INFO    | hybrid epoch  7/15 | train loss 0.1541 acc  95.45% | val loss 0.0775 acc  97.75% | 0.8s
+16:03:49 | INFO    | hybrid epoch  8/15 | train loss 0.0882 acc  97.75% | val loss 0.1101 acc  97.00% | 0.8s
+16:03:50 | INFO    | hybrid epoch  9/15 | train loss 0.0780 acc  98.30% | val loss 0.0670 acc  98.50% | 0.8s
+16:03:51 | INFO    | hybrid epoch 10/15 | train loss 0.0750 acc  98.00% | val loss 0.0648 acc  98.50% | 0.8s
+16:03:52 | INFO    | hybrid epoch 11/15 | train loss 0.0543 acc  98.90% | val loss 0.0554 acc  98.50% | 0.8s
+16:03:52 | INFO    | hybrid epoch 12/15 | train loss 0.0595 acc  98.40% | val loss 0.0645 acc  98.75% | 0.8s
+16:03:53 | INFO    | hybrid epoch 13/15 | train loss 0.0511 acc  98.70% | val loss 0.0515 acc  99.00% | 0.8s
+16:03:54 | INFO    | hybrid epoch 14/15 | train loss 0.0495 acc  98.85% | val loss 0.0545 acc  98.50% | 0.8s
+16:03:55 | INFO    | hybrid epoch 15/15 | train loss 0.0375 acc  99.25% | val loss 0.0547 acc  98.75% | 0.8s
+16:03:55 | INFO    | hybrid | test accuracy 98.97% | macro-F1 0.9895 | 11.9s
+16:03:55 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:03:55 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 36, 'output_scaling': 8, 'head': 44, 'total': 9680}
+16:03:56 | INFO    | hybrid epoch  1/15 | train loss 1.1304 acc  51.35% | val loss 0.9731 acc  54.75% | 0.8s
+16:03:57 | INFO    | hybrid epoch  2/15 | train loss 0.8009 acc  72.75% | val loss 0.6883 acc  81.50% | 1.0s
+16:03:58 | INFO    | hybrid epoch  3/15 | train loss 0.5241 acc  84.75% | val loss 0.3468 acc  92.25% | 1.0s
+16:03:59 | INFO    | hybrid epoch  4/15 | train loss 0.3092 acc  93.00% | val loss 0.2725 acc  94.50% | 0.8s
+16:04:00 | INFO    | hybrid epoch  5/15 | train loss 0.2621 acc  93.10% | val loss 0.3590 acc  91.25% | 0.8s
+16:04:00 | INFO    | hybrid epoch  6/15 | train loss 0.2234 acc  94.60% | val loss 0.1767 acc  94.75% | 0.8s
+16:04:01 | INFO    | hybrid epoch  7/15 | train loss 0.2226 acc  94.20% | val loss 0.0898 acc  98.50% | 0.8s
+16:04:02 | INFO    | hybrid epoch  8/15 | train loss 0.1757 acc  95.75% | val loss 0.1341 acc  97.00% | 0.8s
+16:04:03 | INFO    | hybrid epoch  9/15 | train loss 0.1355 acc  96.55% | val loss 0.0998 acc  98.00% | 0.8s
+16:04:04 | INFO    | hybrid epoch 10/15 | train loss 0.1448 acc  96.25% | val loss 0.0796 acc  98.75% | 0.9s
+16:04:05 | INFO    | hybrid epoch 11/15 | train loss 0.1198 acc  97.45% | val loss 0.1029 acc  97.25% | 0.8s
+16:04:05 | INFO    | hybrid epoch 12/15 | train loss 0.1040 acc  97.55% | val loss 0.1007 acc  97.75% | 0.9s
+16:04:06 | INFO    | hybrid epoch 13/15 | train loss 0.1164 acc  97.35% | val loss 0.0944 acc  97.50% | 0.9s
+16:04:07 | INFO    | hybrid epoch 14/15 | train loss 0.1083 acc  97.25% | val loss 0.0964 acc  97.50% | 0.9s
+16:04:08 | INFO    | hybrid epoch 15/15 | train loss 0.0956 acc  98.10% | val loss 0.0915 acc  98.00% | 0.9s
+16:04:09 | INFO    | hybrid | test accuracy 98.58% | macro-F1 0.9857 | 13.0s
+16:04:09 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:04:09 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 36, 'output_scaling': 8, 'head': 44, 'total': 9680}
+16:04:10 | INFO    | hybrid epoch  1/15 | train loss 1.1347 acc  50.80% | val loss 0.9258 acc  52.50% | 0.8s
+16:04:10 | INFO    | hybrid epoch  2/15 | train loss 0.7402 acc  70.55% | val loss 0.5807 acc  75.50% | 0.9s
+16:04:11 | INFO    | hybrid epoch  3/15 | train loss 0.5177 acc  85.00% | val loss 0.2777 acc  95.75% | 0.8s
+16:04:12 | INFO    | hybrid epoch  4/15 | train loss 0.3655 acc  90.80% | val loss 0.1868 acc  97.75% | 0.8s
+16:04:13 | INFO    | hybrid epoch  5/15 | train loss 0.2998 acc  92.70% | val loss 0.2101 acc  95.75% | 0.8s
+16:04:14 | INFO    | hybrid epoch  6/15 | train loss 0.1847 acc  96.20% | val loss 0.1774 acc  95.50% | 0.8s
+16:04:14 | INFO    | hybrid epoch  7/15 | train loss 0.1533 acc  96.25% | val loss 0.0676 acc  99.00% | 0.8s
+16:04:15 | INFO    | hybrid epoch  8/15 | train loss 0.1359 acc  96.85% | val loss 0.0738 acc  98.50% | 0.8s
+16:04:16 | INFO    | hybrid epoch  9/15 | train loss 0.1117 acc  97.45% | val loss 0.0504 acc  99.75% | 0.8s
+16:04:17 | INFO    | hybrid epoch 10/15 | train loss 0.1098 acc  97.40% | val loss 0.0575 acc  99.00% | 0.8s
+16:04:18 | INFO    | hybrid epoch 11/15 | train loss 0.0845 acc  98.20% | val loss 0.0970 acc  97.75% | 0.8s
+16:04:18 | INFO    | hybrid epoch 12/15 | train loss 0.0865 acc  98.35% | val loss 0.0368 acc  99.25% | 0.8s
+16:04:19 | INFO    | hybrid epoch 13/15 | train loss 0.0787 acc  98.35% | val loss 0.0368 acc  99.50% | 0.8s
+16:04:20 | INFO    | hybrid epoch 14/15 | train loss 0.0719 acc  98.55% | val loss 0.0352 acc  99.75% | 0.8s
+16:04:21 | INFO    | hybrid epoch 15/15 | train loss 0.0609 acc  98.95% | val loss 0.0330 acc  99.75% | 0.8s
+16:04:21 | INFO    | hybrid | test accuracy 99.09% | macro-F1 0.9908 | 12.0s
+16:04:21 | INFO    | ablation | SEL · L=3 · single enc. · 4 qubits       | val 99.17 ± 0.52 | test 98.88 ± 0.26
+16:04:21 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:04:21 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:04:22 | INFO    | hybrid epoch  1/15 | train loss 1.2299 acc  42.30% | val loss 0.9054 acc  64.50% | 1.0s
+16:04:23 | INFO    | hybrid epoch  2/15 | train loss 0.7754 acc  68.80% | val loss 0.6207 acc  82.75% | 1.0s
+16:04:24 | INFO    | hybrid epoch  3/15 | train loss 0.5020 acc  84.95% | val loss 0.3197 acc  94.00% | 0.9s
+16:04:25 | INFO    | hybrid epoch  4/15 | train loss 0.3345 acc  91.25% | val loss 0.1894 acc  97.75% | 0.9s
+16:04:26 | INFO    | hybrid epoch  5/15 | train loss 0.2668 acc  91.85% | val loss 0.3222 acc  90.75% | 1.0s
+16:04:27 | INFO    | hybrid epoch  6/15 | train loss 0.1997 acc  94.60% | val loss 0.1420 acc  97.50% | 0.9s
+16:04:28 | INFO    | hybrid epoch  7/15 | train loss 0.1609 acc  95.90% | val loss 0.0865 acc  98.00% | 0.9s
+16:04:28 | INFO    | hybrid epoch  8/15 | train loss 0.1191 acc  97.65% | val loss 0.1229 acc  97.75% | 0.9s
+16:04:29 | INFO    | hybrid epoch  9/15 | train loss 0.0972 acc  97.95% | val loss 0.1098 acc  97.75% | 0.9s
+16:04:30 | INFO    | hybrid epoch 10/15 | train loss 0.1115 acc  97.20% | val loss 0.0710 acc  98.50% | 0.9s
+16:04:31 | INFO    | hybrid epoch 11/15 | train loss 0.0816 acc  98.25% | val loss 0.0976 acc  97.50% | 1.0s
+16:04:32 | INFO    | hybrid epoch 12/15 | train loss 0.0766 acc  98.30% | val loss 0.0725 acc  98.25% | 0.9s
+16:04:33 | INFO    | hybrid epoch 13/15 | train loss 0.0631 acc  99.00% | val loss 0.0599 acc  98.75% | 0.9s
+16:04:34 | INFO    | hybrid epoch 14/15 | train loss 0.0702 acc  98.60% | val loss 0.0543 acc  99.25% | 1.0s
+16:04:35 | INFO    | hybrid epoch 15/15 | train loss 0.0548 acc  99.20% | val loss 0.0583 acc  98.75% | 1.0s
+16:04:35 | INFO    | hybrid | test accuracy 99.42% | macro-F1 0.9942 | 14.0s
+16:04:35 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:04:35 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:04:36 | INFO    | hybrid epoch  1/15 | train loss 1.1369 acc  48.45% | val loss 0.9793 acc  56.00% | 0.9s
+16:04:37 | INFO    | hybrid epoch  2/15 | train loss 0.7682 acc  70.30% | val loss 0.9906 acc  62.50% | 1.0s
+16:04:38 | INFO    | hybrid epoch  3/15 | train loss 0.4302 acc  87.50% | val loss 0.4079 acc  90.50% | 0.9s
+16:04:39 | INFO    | hybrid epoch  4/15 | train loss 0.3047 acc  91.35% | val loss 0.5241 acc  84.75% | 1.0s
+16:04:40 | INFO    | hybrid epoch  5/15 | train loss 0.2756 acc  92.30% | val loss 0.2646 acc  94.50% | 0.9s
+16:04:41 | INFO    | hybrid epoch  6/15 | train loss 0.2139 acc  94.10% | val loss 0.2143 acc  94.00% | 0.9s
+16:04:42 | INFO    | hybrid epoch  7/15 | train loss 0.2171 acc  93.50% | val loss 0.0758 acc  97.50% | 0.9s
+16:04:43 | INFO    | hybrid epoch  8/15 | train loss 0.1309 acc  97.10% | val loss 0.0989 acc  97.00% | 0.9s
+16:04:44 | INFO    | hybrid epoch  9/15 | train loss 0.1600 acc  95.90% | val loss 0.1139 acc  96.50% | 0.9s
+16:04:45 | INFO    | hybrid epoch 10/15 | train loss 0.1346 acc  96.55% | val loss 0.1311 acc  97.25% | 1.0s
+16:04:46 | INFO    | hybrid epoch 11/15 | train loss 0.1133 acc  97.35% | val loss 0.1076 acc  97.00% | 1.0s
+16:04:47 | INFO    | hybrid epoch 12/15 | train loss 0.0989 acc  97.60% | val loss 0.0607 acc  98.25% | 1.0s
+16:04:48 | INFO    | hybrid epoch 13/15 | train loss 0.0978 acc  97.60% | val loss 0.0824 acc  97.75% | 1.3s
+16:04:49 | INFO    | hybrid epoch 14/15 | train loss 0.0878 acc  97.85% | val loss 0.0618 acc  98.25% | 1.1s
+16:04:50 | INFO    | hybrid epoch 15/15 | train loss 0.1021 acc  97.90% | val loss 0.0692 acc  98.25% | 1.0s
+16:04:51 | INFO    | hybrid | test accuracy 98.99% | macro-F1 0.9898 | 14.8s
+16:04:51 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:04:51 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:04:52 | INFO    | hybrid epoch  1/15 | train loss 1.2924 acc  41.10% | val loss 0.9819 acc  58.75% | 1.1s
+16:04:53 | INFO    | hybrid epoch  2/15 | train loss 0.7894 acc  73.05% | val loss 0.8814 acc  66.50% | 1.1s
+16:04:54 | INFO    | hybrid epoch  3/15 | train loss 0.4098 acc  86.60% | val loss 0.1595 acc  97.00% | 1.0s
+16:04:55 | INFO    | hybrid epoch  4/15 | train loss 0.2033 acc  94.55% | val loss 0.0934 acc  98.25% | 1.0s
+16:04:56 | INFO    | hybrid epoch  5/15 | train loss 0.1520 acc  95.75% | val loss 0.1854 acc  93.75% | 1.0s
+16:04:57 | INFO    | hybrid epoch  6/15 | train loss 0.1301 acc  96.40% | val loss 0.0677 acc  99.00% | 1.1s
+16:04:58 | INFO    | hybrid epoch  7/15 | train loss 0.1018 acc  97.40% | val loss 0.0779 acc  97.50% | 1.1s
+16:04:59 | INFO    | hybrid epoch  8/15 | train loss 0.0837 acc  98.10% | val loss 0.0313 acc  99.50% | 1.1s
+16:05:00 | INFO    | hybrid epoch  9/15 | train loss 0.0794 acc  98.15% | val loss 0.0563 acc  99.00% | 1.1s
+16:05:02 | INFO    | hybrid epoch 10/15 | train loss 0.0767 acc  97.75% | val loss 0.0537 acc  98.50% | 1.3s
+16:05:03 | INFO    | hybrid epoch 11/15 | train loss 0.0573 acc  98.80% | val loss 0.0335 acc  99.50% | 1.0s
+16:05:04 | INFO    | hybrid epoch 12/15 | train loss 0.0475 acc  99.20% | val loss 0.0315 acc  99.25% | 1.1s
+16:05:05 | INFO    | hybrid epoch 13/15 | train loss 0.0420 acc  99.25% | val loss 0.0362 acc  99.00% | 1.3s
+16:05:06 | INFO    | hybrid epoch 14/15 | train loss 0.0444 acc  99.30% | val loss 0.0294 acc  99.25% | 1.1s
+16:05:07 | INFO    | hybrid epoch 15/15 | train loss 0.0388 acc  99.35% | val loss 0.0289 acc  99.50% | 1.1s
+16:05:08 | INFO    | hybrid | test accuracy 99.04% | macro-F1 0.9903 | 16.6s
+16:05:08 | INFO    | ablation | SEL · L=4 · single enc. · 4 qubits       | val 99.00 ± 0.66 | test 99.15 ± 0.24
+16:05:08 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:05:08 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 8, 'head': 80, 'total': 9716}
+16:05:09 | INFO    | hybrid epoch  1/15 | train loss 1.1847 acc  47.00% | val loss 0.8312 acc  72.75% | 1.5s
+16:05:11 | INFO    | hybrid epoch  2/15 | train loss 0.6421 acc  79.60% | val loss 0.3504 acc  90.00% | 1.4s
+16:05:12 | INFO    | hybrid epoch  3/15 | train loss 0.2965 acc  93.55% | val loss 0.1698 acc  96.25% | 1.4s
+16:05:13 | INFO    | hybrid epoch  4/15 | train loss 0.1708 acc  96.25% | val loss 0.1450 acc  96.00% | 1.4s
+16:05:15 | INFO    | hybrid epoch  5/15 | train loss 0.1410 acc  96.55% | val loss 0.1378 acc  95.75% | 1.4s
+16:05:17 | INFO    | hybrid epoch  6/15 | train loss 0.1007 acc  97.80% | val loss 0.0741 acc  98.00% | 1.8s
+16:05:18 | INFO    | hybrid epoch  7/15 | train loss 0.0907 acc  97.80% | val loss 0.0680 acc  98.75% | 1.6s
+16:05:20 | INFO    | hybrid epoch  8/15 | train loss 0.0625 acc  98.65% | val loss 0.1140 acc  97.50% | 1.3s
+16:05:21 | INFO    | hybrid epoch  9/15 | train loss 0.0784 acc  97.85% | val loss 0.0560 acc  98.75% | 1.4s
+16:05:22 | INFO    | hybrid epoch 10/15 | train loss 0.0787 acc  98.00% | val loss 0.0867 acc  97.50% | 1.5s
+16:05:24 | INFO    | hybrid epoch 11/15 | train loss 0.0433 acc  99.00% | val loss 0.0549 acc  98.75% | 1.5s
+16:05:25 | INFO    | hybrid epoch 12/15 | train loss 0.0413 acc  99.05% | val loss 0.0488 acc  99.25% | 1.4s
+16:05:27 | INFO    | hybrid epoch 13/15 | train loss 0.0329 acc  99.40% | val loss 0.0488 acc  99.00% | 1.4s
+16:05:28 | INFO    | hybrid epoch 14/15 | train loss 0.0372 acc  99.00% | val loss 0.0510 acc  99.00% | 1.4s
+16:05:29 | INFO    | hybrid epoch 15/15 | train loss 0.0322 acc  99.40% | val loss 0.0481 acc  99.25% | 1.4s
+16:05:30 | INFO    | hybrid | test accuracy 99.25% | macro-F1 0.9925 | 21.6s
+16:05:30 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:05:30 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 8, 'head': 80, 'total': 9716}
+16:05:31 | INFO    | hybrid epoch  1/15 | train loss 1.1997 acc  45.80% | val loss 0.8300 acc  71.00% | 1.5s
+16:05:33 | INFO    | hybrid epoch  2/15 | train loss 0.6699 acc  77.80% | val loss 0.3480 acc  93.75% | 1.1s
+16:05:34 | INFO    | hybrid epoch  3/15 | train loss 0.3156 acc  92.40% | val loss 0.1968 acc  95.00% | 1.2s
+16:05:35 | INFO    | hybrid epoch  4/15 | train loss 0.2159 acc  94.40% | val loss 0.1606 acc  95.75% | 1.2s
+16:05:36 | INFO    | hybrid epoch  5/15 | train loss 0.1605 acc  96.00% | val loss 0.0913 acc  97.25% | 1.2s
+16:05:37 | INFO    | hybrid epoch  6/15 | train loss 0.1122 acc  97.10% | val loss 0.2025 acc  94.25% | 1.2s
+16:05:39 | INFO    | hybrid epoch  7/15 | train loss 0.1115 acc  96.85% | val loss 0.0517 acc  98.25% | 1.3s
+16:05:40 | INFO    | hybrid epoch  8/15 | train loss 0.0813 acc  98.10% | val loss 0.0578 acc  98.00% | 1.3s
+16:05:41 | INFO    | hybrid epoch  9/15 | train loss 0.0673 acc  98.00% | val loss 0.0417 acc  99.00% | 1.2s
+16:05:43 | INFO    | hybrid epoch 10/15 | train loss 0.0561 acc  98.35% | val loss 0.0374 acc  98.75% | 1.4s
+16:05:44 | INFO    | hybrid epoch 11/15 | train loss 0.0355 acc  99.15% | val loss 0.0488 acc  99.00% | 1.2s
+16:05:45 | INFO    | hybrid epoch 12/15 | train loss 0.0428 acc  98.95% | val loss 0.0344 acc  99.00% | 1.2s
+16:05:46 | INFO    | hybrid epoch 13/15 | train loss 0.0327 acc  99.20% | val loss 0.0335 acc  99.25% | 1.1s
+16:05:47 | INFO    | hybrid epoch 14/15 | train loss 0.0383 acc  98.85% | val loss 0.0347 acc  98.25% | 1.1s
+16:05:48 | INFO    | hybrid epoch 15/15 | train loss 0.0274 acc  99.50% | val loss 0.0354 acc  99.00% | 1.1s
+16:05:49 | INFO    | hybrid | test accuracy 99.25% | macro-F1 0.9925 | 18.4s
+16:05:49 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:05:49 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 8, 'head': 80, 'total': 9716}
+16:05:50 | INFO    | hybrid epoch  1/15 | train loss 1.1564 acc  49.25% | val loss 0.5824 acc  83.75% | 1.2s
+16:05:51 | INFO    | hybrid epoch  2/15 | train loss 0.6797 acc  77.20% | val loss 0.3525 acc  94.25% | 1.1s
+16:05:52 | INFO    | hybrid epoch  3/15 | train loss 0.4213 acc  88.05% | val loss 0.3315 acc  90.75% | 1.1s
+16:05:53 | INFO    | hybrid epoch  4/15 | train loss 0.2764 acc  93.55% | val loss 0.1557 acc  97.50% | 1.1s
+16:05:54 | INFO    | hybrid epoch  5/15 | train loss 0.2087 acc  93.75% | val loss 0.1328 acc  96.75% | 1.2s
+16:05:56 | INFO    | hybrid epoch  6/15 | train loss 0.1839 acc  94.60% | val loss 0.0791 acc  98.50% | 1.1s
+16:05:57 | INFO    | hybrid epoch  7/15 | train loss 0.1509 acc  95.60% | val loss 0.0496 acc  99.50% | 1.1s
+16:05:58 | INFO    | hybrid epoch  8/15 | train loss 0.1484 acc  96.00% | val loss 0.0560 acc  99.00% | 1.2s
+16:05:59 | INFO    | hybrid epoch  9/15 | train loss 0.1123 acc  97.80% | val loss 0.0461 acc  99.25% | 1.2s
+16:06:00 | INFO    | hybrid epoch 10/15 | train loss 0.1090 acc  96.95% | val loss 0.0849 acc  97.50% | 1.1s
+16:06:01 | INFO    | hybrid epoch 11/15 | train loss 0.1121 acc  97.10% | val loss 0.0500 acc  98.50% | 1.1s
+16:06:02 | INFO    | hybrid epoch 12/15 | train loss 0.0891 acc  98.15% | val loss 0.0451 acc  99.00% | 1.2s
+16:06:04 | INFO    | hybrid epoch 13/15 | train loss 0.0759 acc  98.35% | val loss 0.0523 acc  99.00% | 1.1s
+16:06:05 | INFO    | hybrid epoch 14/15 | train loss 0.0699 acc  98.25% | val loss 0.0404 acc  99.00% | 1.2s
+16:06:06 | INFO    | hybrid epoch 15/15 | train loss 0.0815 acc  98.25% | val loss 0.0352 acc  99.25% | 1.1s
+16:06:06 | INFO    | hybrid | test accuracy 98.77% | macro-F1 0.9876 | 17.0s
+16:06:06 | INFO    | ablation | SEL · L=6 · single enc. · 4 qubits       | val 99.33 ± 0.14 | test 99.09 ± 0.28
+16:06:06 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:06:06 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 24, 'output_scaling': 8, 'head': 32, 'total': 9668}
+16:06:07 | INFO    | hybrid epoch  1/15 | train loss 1.3191 acc  38.70% | val loss 1.0611 acc  50.50% | 0.7s
+16:06:08 | INFO    | hybrid epoch  2/15 | train loss 1.0110 acc  56.95% | val loss 0.9969 acc  60.00% | 0.8s
+16:06:08 | INFO    | hybrid epoch  3/15 | train loss 0.7879 acc  72.75% | val loss 0.6173 acc  86.25% | 0.7s
+16:06:09 | INFO    | hybrid epoch  4/15 | train loss 0.5740 acc  84.90% | val loss 0.4460 acc  89.25% | 0.7s
+16:06:10 | INFO    | hybrid epoch  5/15 | train loss 0.4487 acc  88.95% | val loss 0.2790 acc  95.50% | 0.7s
+16:06:10 | INFO    | hybrid epoch  6/15 | train loss 0.3768 acc  91.85% | val loss 0.1840 acc  97.50% | 0.7s
+16:06:11 | INFO    | hybrid epoch  7/15 | train loss 0.3126 acc  93.15% | val loss 0.1877 acc  96.75% | 0.7s
+16:06:12 | INFO    | hybrid epoch  8/15 | train loss 0.2460 acc  95.50% | val loss 0.1807 acc  96.25% | 0.7s
+16:06:12 | INFO    | hybrid epoch  9/15 | train loss 0.2258 acc  95.75% | val loss 0.1348 acc  98.00% | 0.7s
+16:06:13 | INFO    | hybrid epoch 10/15 | train loss 0.2061 acc  96.55% | val loss 0.1207 acc  98.50% | 0.7s
+16:06:14 | INFO    | hybrid epoch 11/15 | train loss 0.2019 acc  95.80% | val loss 0.1181 acc  98.75% | 0.7s
+16:06:15 | INFO    | hybrid epoch 12/15 | train loss 0.1759 acc  97.10% | val loss 0.1125 acc  98.25% | 0.7s
+16:06:15 | INFO    | hybrid epoch 13/15 | train loss 0.1660 acc  97.35% | val loss 0.1158 acc  98.75% | 0.7s
+16:06:16 | INFO    | hybrid epoch 14/15 | train loss 0.1475 acc  98.10% | val loss 0.1115 acc  98.75% | 0.8s
+16:06:17 | INFO    | hybrid epoch 15/15 | train loss 0.1600 acc  96.70% | val loss 0.1061 acc  98.75% | 0.7s
+16:06:17 | INFO    | hybrid | test accuracy 99.06% | macro-F1 0.9906 | 10.6s
+16:06:17 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:06:17 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 24, 'output_scaling': 8, 'head': 32, 'total': 9668}
+16:06:18 | INFO    | hybrid epoch  1/15 | train loss 1.3263 acc  42.75% | val loss 1.0828 acc  58.25% | 0.7s
+16:06:19 | INFO    | hybrid epoch  2/15 | train loss 0.9641 acc  64.35% | val loss 0.7109 acc  78.75% | 0.8s
+16:06:19 | INFO    | hybrid epoch  3/15 | train loss 0.7231 acc  76.35% | val loss 0.6673 acc  80.00% | 0.7s
+16:06:20 | INFO    | hybrid epoch  4/15 | train loss 0.6797 acc  77.35% | val loss 0.6027 acc  83.75% | 0.8s
+16:06:21 | INFO    | hybrid epoch  5/15 | train loss 0.5827 acc  81.30% | val loss 0.7964 acc  66.50% | 0.7s
+16:06:22 | INFO    | hybrid epoch  6/15 | train loss 0.4876 acc  84.85% | val loss 0.2755 acc  93.25% | 0.7s
+16:06:22 | INFO    | hybrid epoch  7/15 | train loss 0.5121 acc  83.85% | val loss 0.3526 acc  91.75% | 0.8s
+16:06:23 | INFO    | hybrid epoch  8/15 | train loss 0.4843 acc  84.65% | val loss 0.5122 acc  83.75% | 0.7s
+16:06:24 | INFO    | hybrid epoch  9/15 | train loss 0.3582 acc  89.50% | val loss 0.5753 acc  80.00% | 0.8s
+16:06:24 | INFO    | hybrid epoch 10/15 | train loss 0.3284 acc  90.35% | val loss 0.6102 acc  78.50% | 0.7s
+16:06:25 | INFO    | hybrid epoch 11/15 | train loss 0.3415 acc  90.05% | val loss 0.4168 acc  85.75% | 0.8s
+16:06:26 | INFO    | hybrid epoch 12/15 | train loss 0.3019 acc  91.85% | val loss 0.5718 acc  79.75% | 0.7s
+16:06:27 | INFO    | hybrid epoch 13/15 | train loss 0.2812 acc  92.40% | val loss 0.5957 acc  79.00% | 0.8s
+16:06:28 | INFO    | hybrid epoch 14/15 | train loss 0.2928 acc  91.85% | val loss 0.6378 acc  75.50% | 0.8s
+16:06:28 | INFO    | hybrid epoch 15/15 | train loss 0.3060 acc  90.75% | val loss 0.4483 acc  84.00% | 0.8s
+16:06:29 | INFO    | hybrid | test accuracy 95.89% | macro-F1 0.9584 | 11.4s
+16:06:29 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:06:29 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 24, 'output_scaling': 8, 'head': 32, 'total': 9668}
+16:06:30 | INFO    | hybrid epoch  1/15 | train loss 1.3287 acc  38.30% | val loss 1.0339 acc  59.50% | 0.9s
+16:06:31 | INFO    | hybrid epoch  2/15 | train loss 0.9394 acc  65.25% | val loss 0.9500 acc  66.75% | 0.8s
+16:06:31 | INFO    | hybrid epoch  3/15 | train loss 0.7861 acc  70.75% | val loss 0.8041 acc  73.00% | 0.8s
+16:06:32 | INFO    | hybrid epoch  4/15 | train loss 0.6723 acc  75.35% | val loss 0.8165 acc  62.25% | 0.7s
+16:06:33 | INFO    | hybrid epoch  5/15 | train loss 0.5500 acc  81.20% | val loss 0.7350 acc  68.75% | 0.7s
+16:06:33 | INFO    | hybrid epoch  6/15 | train loss 0.5109 acc  82.05% | val loss 0.4815 acc  84.00% | 0.7s
+16:06:34 | INFO    | hybrid epoch  7/15 | train loss 0.4945 acc  82.70% | val loss 0.5929 acc  79.25% | 0.7s
+16:06:35 | INFO    | hybrid epoch  8/15 | train loss 0.4436 acc  84.40% | val loss 0.7993 acc  60.00% | 0.7s
+16:06:36 | INFO    | hybrid epoch  9/15 | train loss 0.4409 acc  84.60% | val loss 0.4247 acc  86.00% | 0.7s
+16:06:36 | INFO    | hybrid epoch 10/15 | train loss 0.4046 acc  87.30% | val loss 0.4987 acc  84.75% | 0.7s
+16:06:37 | INFO    | hybrid epoch 11/15 | train loss 0.3348 acc  88.75% | val loss 0.3589 acc  88.50% | 0.7s
+16:06:38 | INFO    | hybrid epoch 12/15 | train loss 0.3403 acc  89.40% | val loss 0.2495 acc  93.50% | 0.7s
+16:06:39 | INFO    | hybrid epoch 13/15 | train loss 0.3415 acc  89.85% | val loss 0.2987 acc  90.50% | 0.8s
+16:06:39 | INFO    | hybrid epoch 14/15 | train loss 0.3431 acc  90.25% | val loss 0.2714 acc  90.50% | 0.8s
+16:06:40 | INFO    | hybrid epoch 15/15 | train loss 0.3403 acc  90.20% | val loss 0.3193 acc  91.25% | 0.7s
+16:06:40 | INFO    | hybrid | test accuracy 93.43% | macro-F1 0.9328 | 11.1s
+16:06:40 | INFO    | ablation | SEL · L=2 · re-upload · 4 qubits         | val 95.17 ± 3.11 | test 96.13 ± 2.82
+16:06:40 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:06:40 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 36, 'output_scaling': 8, 'head': 44, 'total': 9680}
+16:06:41 | INFO    | hybrid epoch  1/15 | train loss 1.4289 acc  28.55% | val loss 1.5306 acc  22.50% | 1.0s
+16:06:42 | INFO    | hybrid epoch  2/15 | train loss 1.1628 acc  48.35% | val loss 0.9849 acc  66.00% | 1.0s
+16:06:43 | INFO    | hybrid epoch  3/15 | train loss 0.8728 acc  63.75% | val loss 0.7178 acc  66.50% | 0.9s
+16:06:44 | INFO    | hybrid epoch  4/15 | train loss 0.6875 acc  73.30% | val loss 0.8188 acc  68.50% | 1.0s
+16:06:45 | INFO    | hybrid epoch  5/15 | train loss 0.5542 acc  81.55% | val loss 0.7157 acc  70.25% | 1.0s
+16:06:46 | INFO    | hybrid epoch  6/15 | train loss 0.4566 acc  87.10% | val loss 0.3956 acc  89.50% | 1.2s
+16:06:47 | INFO    | hybrid epoch  7/15 | train loss 0.4041 acc  87.70% | val loss 0.2142 acc  96.25% | 1.0s
+16:06:48 | INFO    | hybrid epoch  8/15 | train loss 0.3438 acc  90.30% | val loss 0.2000 acc  96.75% | 1.0s
+16:06:50 | INFO    | hybrid epoch  9/15 | train loss 0.2897 acc  93.20% | val loss 0.1880 acc  95.75% | 1.1s
+16:06:50 | INFO    | hybrid epoch 10/15 | train loss 0.2655 acc  92.90% | val loss 0.1489 acc  97.00% | 1.0s
+16:06:52 | INFO    | hybrid epoch 11/15 | train loss 0.2741 acc  92.55% | val loss 0.1605 acc  96.50% | 1.0s
+16:06:52 | INFO    | hybrid epoch 12/15 | train loss 0.2258 acc  94.95% | val loss 0.1466 acc  96.75% | 1.0s
+16:06:53 | INFO    | hybrid epoch 13/15 | train loss 0.2113 acc  95.85% | val loss 0.1284 acc  98.25% | 0.9s
+16:06:54 | INFO    | hybrid epoch 14/15 | train loss 0.2077 acc  95.05% | val loss 0.1203 acc  97.25% | 0.9s
+16:06:55 | INFO    | hybrid epoch 15/15 | train loss 0.1893 acc  96.55% | val loss 0.1250 acc  97.25% | 1.0s
+16:06:56 | INFO    | hybrid | test accuracy 98.44% | macro-F1 0.9843 | 15.0s
+16:06:56 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:06:56 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 36, 'output_scaling': 8, 'head': 44, 'total': 9680}
+16:06:57 | INFO    | hybrid epoch  1/15 | train loss 1.3763 acc  32.35% | val loss 1.2496 acc  41.00% | 1.2s
+16:06:58 | INFO    | hybrid epoch  2/15 | train loss 1.0437 acc  52.20% | val loss 0.9975 acc  49.00% | 0.9s
+16:06:59 | INFO    | hybrid epoch  3/15 | train loss 0.8546 acc  64.65% | val loss 0.7392 acc  68.25% | 1.1s
+16:07:00 | INFO    | hybrid epoch  4/15 | train loss 0.7128 acc  71.35% | val loss 0.7348 acc  66.00% | 0.9s
+16:07:01 | INFO    | hybrid epoch  5/15 | train loss 0.6155 acc  77.45% | val loss 0.4701 acc  87.50% | 0.9s
+16:07:02 | INFO    | hybrid epoch  6/15 | train loss 0.5233 acc  82.35% | val loss 0.3832 acc  91.00% | 0.9s
+16:07:03 | INFO    | hybrid epoch  7/15 | train loss 0.4566 acc  85.50% | val loss 0.3987 acc  88.75% | 0.9s
+16:07:04 | INFO    | hybrid epoch  8/15 | train loss 0.3844 acc  89.15% | val loss 0.4865 acc  82.25% | 0.9s
+16:07:05 | INFO    | hybrid epoch  9/15 | train loss 0.3287 acc  91.00% | val loss 0.3349 acc  91.00% | 1.0s
+16:07:06 | INFO    | hybrid epoch 10/15 | train loss 0.3110 acc  91.30% | val loss 0.3023 acc  90.50% | 1.0s
+16:07:07 | INFO    | hybrid epoch 11/15 | train loss 0.2684 acc  93.10% | val loss 0.2196 acc  94.25% | 1.2s
+16:07:08 | INFO    | hybrid epoch 12/15 | train loss 0.2768 acc  92.40% | val loss 0.2483 acc  93.25% | 1.1s
+16:07:09 | INFO    | hybrid epoch 13/15 | train loss 0.2500 acc  94.05% | val loss 0.2125 acc  94.25% | 1.1s
+16:07:10 | INFO    | hybrid epoch 14/15 | train loss 0.2262 acc  93.85% | val loss 0.2126 acc  94.50% | 1.0s
+16:07:11 | INFO    | hybrid epoch 15/15 | train loss 0.2350 acc  94.40% | val loss 0.2190 acc  94.25% | 1.0s
+16:07:11 | INFO    | hybrid | test accuracy 97.14% | macro-F1 0.9712 | 15.1s
+16:07:11 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:07:11 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 36, 'output_scaling': 8, 'head': 44, 'total': 9680}
+16:07:13 | INFO    | hybrid epoch  1/15 | train loss 1.3161 acc  38.10% | val loss 0.9763 acc  64.75% | 1.2s
+16:07:14 | INFO    | hybrid epoch  2/15 | train loss 0.9513 acc  60.90% | val loss 0.6865 acc  72.25% | 1.8s
+16:07:15 | INFO    | hybrid epoch  3/15 | train loss 0.7965 acc  69.05% | val loss 0.8926 acc  57.50% | 1.0s
+16:07:16 | INFO    | hybrid epoch  4/15 | train loss 0.6770 acc  74.40% | val loss 0.9265 acc  52.50% | 0.9s
+16:07:17 | INFO    | hybrid epoch  5/15 | train loss 0.6003 acc  77.70% | val loss 0.5930 acc  75.50% | 1.0s
+16:07:18 | INFO    | hybrid epoch  6/15 | train loss 0.5399 acc  80.05% | val loss 0.3298 acc  89.25% | 0.9s
+16:07:19 | INFO    | hybrid epoch  7/15 | train loss 0.5050 acc  81.35% | val loss 0.3860 acc  88.25% | 0.9s
+16:07:20 | INFO    | hybrid epoch  8/15 | train loss 0.4225 acc  85.95% | val loss 0.3114 acc  89.25% | 0.9s
+16:07:21 | INFO    | hybrid epoch  9/15 | train loss 0.3869 acc  88.10% | val loss 0.4569 acc  83.00% | 1.0s
+16:07:22 | INFO    | hybrid epoch 10/15 | train loss 0.4036 acc  87.35% | val loss 0.2548 acc  93.50% | 1.1s
+16:07:23 | INFO    | hybrid epoch 11/15 | train loss 0.3337 acc  89.65% | val loss 0.3137 acc  91.50% | 1.0s
+16:07:24 | INFO    | hybrid epoch 12/15 | train loss 0.3254 acc  89.45% | val loss 0.2431 acc  94.00% | 0.9s
+16:07:25 | INFO    | hybrid epoch 13/15 | train loss 0.2980 acc  90.70% | val loss 0.3717 acc  88.50% | 1.1s
+16:07:26 | INFO    | hybrid epoch 14/15 | train loss 0.3093 acc  90.35% | val loss 0.2267 acc  94.50% | 1.2s
+16:07:27 | INFO    | hybrid epoch 15/15 | train loss 0.2900 acc  91.55% | val loss 0.1961 acc  95.50% | 1.0s
+16:07:28 | INFO    | hybrid | test accuracy 95.41% | macro-F1 0.9530 | 16.0s
+16:07:28 | INFO    | ablation | SEL · L=3 · re-upload · 4 qubits         | val 96.08 ± 1.94 | test 96.99 ± 1.52
+16:07:28 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:07:28 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:07:29 | INFO    | hybrid epoch  1/15 | train loss 1.1964 acc  43.15% | val loss 1.0085 acc  49.00% | 1.4s
+16:07:31 | INFO    | hybrid epoch  2/15 | train loss 0.9967 acc  52.85% | val loss 0.9811 acc  52.50% | 1.5s
+16:07:32 | INFO    | hybrid epoch  3/15 | train loss 0.8097 acc  69.35% | val loss 0.7388 acc  75.75% | 1.3s
+16:07:33 | INFO    | hybrid epoch  4/15 | train loss 0.6075 acc  81.10% | val loss 0.4354 acc  91.50% | 1.5s
+16:07:35 | INFO    | hybrid epoch  5/15 | train loss 0.4882 acc  86.50% | val loss 0.3597 acc  91.25% | 1.3s
+16:07:36 | INFO    | hybrid epoch  6/15 | train loss 0.4148 acc  89.30% | val loss 0.3143 acc  94.50% | 1.2s
+16:07:37 | INFO    | hybrid epoch  7/15 | train loss 0.3382 acc  91.45% | val loss 0.2460 acc  94.00% | 1.1s
+16:07:38 | INFO    | hybrid epoch  8/15 | train loss 0.2690 acc  93.80% | val loss 0.1861 acc  96.50% | 1.2s
+16:07:39 | INFO    | hybrid epoch  9/15 | train loss 0.2179 acc  95.00% | val loss 0.1647 acc  97.00% | 1.1s
+16:07:40 | INFO    | hybrid epoch 10/15 | train loss 0.2003 acc  95.35% | val loss 0.1404 acc  96.75% | 1.1s
+16:07:42 | INFO    | hybrid epoch 11/15 | train loss 0.1733 acc  96.20% | val loss 0.1409 acc  97.00% | 1.2s
+16:07:43 | INFO    | hybrid epoch 12/15 | train loss 0.1707 acc  96.70% | val loss 0.1424 acc  97.50% | 1.3s
+16:07:44 | INFO    | hybrid epoch 13/15 | train loss 0.1528 acc  97.50% | val loss 0.1114 acc  98.00% | 1.3s
+16:07:46 | INFO    | hybrid epoch 14/15 | train loss 0.1506 acc  97.10% | val loss 0.1094 acc  98.50% | 1.3s
+16:07:47 | INFO    | hybrid epoch 15/15 | train loss 0.1392 acc  97.15% | val loss 0.1114 acc  98.00% | 1.3s
+16:07:47 | INFO    | hybrid | test accuracy 98.46% | macro-F1 0.9844 | 19.1s
+16:07:47 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:07:47 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:07:49 | INFO    | hybrid epoch  1/15 | train loss 1.3190 acc  37.50% | val loss 1.1242 acc  46.25% | 1.3s
+16:07:50 | INFO    | hybrid epoch  2/15 | train loss 1.0161 acc  52.15% | val loss 0.9351 acc  59.75% | 1.2s
+16:07:51 | INFO    | hybrid epoch  3/15 | train loss 0.8609 acc  65.50% | val loss 0.6867 acc  81.00% | 1.2s
+16:07:52 | INFO    | hybrid epoch  4/15 | train loss 0.6627 acc  79.75% | val loss 0.4988 acc  86.00% | 1.2s
+16:07:54 | INFO    | hybrid epoch  5/15 | train loss 0.5393 acc  85.20% | val loss 0.5175 acc  84.75% | 1.3s
+16:07:55 | INFO    | hybrid epoch  6/15 | train loss 0.3997 acc  90.65% | val loss 0.3004 acc  95.00% | 1.3s
+16:07:56 | INFO    | hybrid epoch  7/15 | train loss 0.3593 acc  91.05% | val loss 0.4737 acc  85.75% | 1.3s
+16:07:57 | INFO    | hybrid epoch  8/15 | train loss 0.2795 acc  93.70% | val loss 0.1890 acc  95.50% | 1.1s
+16:07:59 | INFO    | hybrid epoch  9/15 | train loss 0.2324 acc  94.10% | val loss 0.2018 acc  94.75% | 1.1s
+16:08:00 | INFO    | hybrid epoch 10/15 | train loss 0.2226 acc  94.70% | val loss 0.1453 acc  97.00% | 1.1s
+16:08:01 | INFO    | hybrid epoch 11/15 | train loss 0.1784 acc  96.25% | val loss 0.1374 acc  96.00% | 1.1s
+16:08:02 | INFO    | hybrid epoch 12/15 | train loss 0.2007 acc  95.60% | val loss 0.1234 acc  97.25% | 1.2s
+16:08:03 | INFO    | hybrid epoch 13/15 | train loss 0.1676 acc  96.40% | val loss 0.1210 acc  96.75% | 1.2s
+16:08:04 | INFO    | hybrid epoch 14/15 | train loss 0.1548 acc  97.10% | val loss 0.1221 acc  97.25% | 1.1s
+16:08:05 | INFO    | hybrid epoch 15/15 | train loss 0.1445 acc  97.40% | val loss 0.1102 acc  97.75% | 1.3s
+16:08:06 | INFO    | hybrid | test accuracy 99.01% | macro-F1 0.9900 | 18.0s
+16:08:06 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:08:06 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:08:07 | INFO    | hybrid epoch  1/15 | train loss 1.4540 acc  27.15% | val loss 1.3242 acc  36.50% | 1.3s
+16:08:09 | INFO    | hybrid epoch  2/15 | train loss 1.3364 acc  35.75% | val loss 1.3242 acc  34.25% | 1.3s
+16:08:10 | INFO    | hybrid epoch  3/15 | train loss 1.2760 acc  40.55% | val loss 1.3540 acc  30.25% | 1.4s
+16:08:11 | INFO    | hybrid epoch  4/15 | train loss 1.1174 acc  53.75% | val loss 0.9784 acc  62.75% | 1.2s
+16:08:12 | INFO    | hybrid epoch  5/15 | train loss 0.8829 acc  69.60% | val loss 1.0429 acc  53.25% | 1.2s
+16:08:14 | INFO    | hybrid epoch  6/15 | train loss 0.7161 acc  77.15% | val loss 0.5581 acc  85.50% | 1.2s
+16:08:15 | INFO    | hybrid epoch  7/15 | train loss 0.6086 acc  82.30% | val loss 0.4618 acc  92.75% | 1.3s
+16:08:16 | INFO    | hybrid epoch  8/15 | train loss 0.5033 acc  85.15% | val loss 0.2944 acc  95.25% | 1.2s
+16:08:17 | INFO    | hybrid epoch  9/15 | train loss 0.4956 acc  85.15% | val loss 0.3732 acc  90.50% | 1.3s
+16:08:19 | INFO    | hybrid epoch 10/15 | train loss 0.4615 acc  86.00% | val loss 0.2503 acc  95.50% | 1.4s
+16:08:20 | INFO    | hybrid epoch 11/15 | train loss 0.3771 acc  89.35% | val loss 0.2260 acc  96.00% | 1.3s
+16:08:21 | INFO    | hybrid epoch 12/15 | train loss 0.3478 acc  90.95% | val loss 0.2274 acc  96.25% | 1.4s
+16:08:23 | INFO    | hybrid epoch 13/15 | train loss 0.3617 acc  89.60% | val loss 0.2145 acc  96.50% | 1.5s
+16:08:24 | INFO    | hybrid epoch 14/15 | train loss 0.3641 acc  90.50% | val loss 0.2097 acc  96.75% | 1.3s
+16:08:26 | INFO    | hybrid epoch 15/15 | train loss 0.3338 acc  91.50% | val loss 0.1894 acc  97.25% | 1.4s
+16:08:26 | INFO    | hybrid | test accuracy 97.67% | macro-F1 0.9764 | 19.8s
+16:08:26 | INFO    | ablation | SEL · L=4 · re-upload · 4 qubits         | val 97.83 ± 0.63 | test 98.38 ± 0.68
+16:08:26 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:08:26 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 8, 'head': 80, 'total': 9716}
+16:08:28 | INFO    | hybrid epoch  1/15 | train loss 1.3625 acc  35.75% | val loss 1.1477 acc  51.00% | 1.7s
+16:08:29 | INFO    | hybrid epoch  2/15 | train loss 1.0852 acc  50.20% | val loss 1.0326 acc  53.00% | 1.5s
+16:08:31 | INFO    | hybrid epoch  3/15 | train loss 0.8987 acc  62.30% | val loss 0.8309 acc  66.00% | 1.5s
+16:08:32 | INFO    | hybrid epoch  4/15 | train loss 0.7368 acc  73.15% | val loss 0.5661 acc  88.50% | 1.4s
+16:08:34 | INFO    | hybrid epoch  5/15 | train loss 0.5702 acc  82.90% | val loss 0.5349 acc  84.00% | 1.4s
+16:08:35 | INFO    | hybrid epoch  6/15 | train loss 0.4766 acc  85.65% | val loss 0.5667 acc  80.50% | 1.5s
+16:08:37 | INFO    | hybrid epoch  7/15 | train loss 0.3970 acc  88.30% | val loss 0.3920 acc  90.00% | 1.7s
+16:08:39 | INFO    | hybrid epoch  8/15 | train loss 0.2969 acc  92.65% | val loss 0.2663 acc  93.75% | 1.7s
+16:08:40 | INFO    | hybrid epoch  9/15 | train loss 0.2542 acc  93.90% | val loss 0.1672 acc  95.50% | 1.5s
+16:08:42 | INFO    | hybrid epoch 10/15 | train loss 0.2559 acc  93.70% | val loss 0.1232 acc  97.75% | 1.5s
+16:08:43 | INFO    | hybrid epoch 11/15 | train loss 0.2133 acc  94.45% | val loss 0.1115 acc  98.25% | 1.6s
+16:08:45 | INFO    | hybrid epoch 12/15 | train loss 0.2021 acc  95.20% | val loss 0.1091 acc  98.25% | 1.8s
+16:08:47 | INFO    | hybrid epoch 13/15 | train loss 0.1940 acc  95.95% | val loss 0.0922 acc  98.25% | 1.4s
+16:08:48 | INFO    | hybrid epoch 14/15 | train loss 0.1860 acc  95.85% | val loss 0.0937 acc  98.25% | 1.4s
+16:08:50 | INFO    | hybrid epoch 15/15 | train loss 0.1683 acc  95.85% | val loss 0.0932 acc  98.00% | 1.6s
+16:08:50 | INFO    | hybrid | test accuracy 98.24% | macro-F1 0.9822 | 23.3s
+16:08:50 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:08:50 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 8, 'head': 80, 'total': 9716}
+16:08:52 | INFO    | hybrid epoch  1/15 | train loss 1.3421 acc  36.30% | val loss 1.1086 acc  45.50% | 1.7s
+16:08:54 | INFO    | hybrid epoch  2/15 | train loss 1.0711 acc  50.85% | val loss 0.8300 acc  71.25% | 1.8s
+16:08:55 | INFO    | hybrid epoch  3/15 | train loss 0.8478 acc  64.95% | val loss 0.7501 acc  77.25% | 1.6s
+16:08:57 | INFO    | hybrid epoch  4/15 | train loss 0.7519 acc  70.75% | val loss 0.6886 acc  74.50% | 1.7s
+16:08:59 | INFO    | hybrid epoch  5/15 | train loss 0.5926 acc  80.25% | val loss 0.4205 acc  91.25% | 1.7s
+16:09:01 | INFO    | hybrid epoch  6/15 | train loss 0.4399 acc  87.55% | val loss 0.4363 acc  88.50% | 2.2s
+16:09:03 | INFO    | hybrid epoch  7/15 | train loss 0.4021 acc  88.30% | val loss 0.2547 acc  93.50% | 1.9s
+16:09:04 | INFO    | hybrid epoch  8/15 | train loss 0.3357 acc  90.00% | val loss 0.2321 acc  94.00% | 1.6s
+16:09:06 | INFO    | hybrid epoch  9/15 | train loss 0.2491 acc  93.55% | val loss 0.2694 acc  91.00% | 1.4s
+16:09:07 | INFO    | hybrid epoch 10/15 | train loss 0.2247 acc  94.15% | val loss 0.1338 acc  97.75% | 1.4s
+16:09:08 | INFO    | hybrid epoch 11/15 | train loss 0.1892 acc  95.65% | val loss 0.1346 acc  97.25% | 1.4s
+16:09:10 | INFO    | hybrid epoch 12/15 | train loss 0.1896 acc  95.15% | val loss 0.1209 acc  97.25% | 1.4s
+16:09:11 | INFO    | hybrid epoch 13/15 | train loss 0.1595 acc  96.70% | val loss 0.1160 acc  97.50% | 1.5s
+16:09:13 | INFO    | hybrid epoch 14/15 | train loss 0.1470 acc  96.75% | val loss 0.1088 acc  98.25% | 1.5s
+16:09:14 | INFO    | hybrid epoch 15/15 | train loss 0.1471 acc  97.05% | val loss 0.1091 acc  98.50% | 1.6s
+16:09:15 | INFO    | hybrid | test accuracy 98.99% | macro-F1 0.9899 | 24.3s
+16:09:15 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:09:15 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 72, 'output_scaling': 8, 'head': 80, 'total': 9716}
+16:09:17 | INFO    | hybrid epoch  1/15 | train loss 1.2740 acc  41.55% | val loss 1.1266 acc  46.75% | 1.8s
+16:09:18 | INFO    | hybrid epoch  2/15 | train loss 1.0175 acc  54.35% | val loss 0.8603 acc  65.00% | 1.5s
+16:09:19 | INFO    | hybrid epoch  3/15 | train loss 0.8888 acc  64.35% | val loss 0.7466 acc  71.75% | 1.4s
+16:09:21 | INFO    | hybrid epoch  4/15 | train loss 0.7018 acc  76.45% | val loss 0.5332 acc  89.00% | 1.5s
+16:09:23 | INFO    | hybrid epoch  5/15 | train loss 0.6238 acc  78.65% | val loss 0.4639 acc  87.50% | 1.5s
+16:09:24 | INFO    | hybrid epoch  6/15 | train loss 0.5453 acc  82.65% | val loss 0.3680 acc  90.25% | 1.4s
+16:09:26 | INFO    | hybrid epoch  7/15 | train loss 0.5039 acc  84.30% | val loss 0.4246 acc  86.75% | 1.6s
+16:09:27 | INFO    | hybrid epoch  8/15 | train loss 0.4354 acc  86.35% | val loss 0.5263 acc  83.00% | 1.5s
+16:09:29 | INFO    | hybrid epoch  9/15 | train loss 0.3886 acc  88.45% | val loss 0.2103 acc  95.00% | 1.5s
+16:09:30 | INFO    | hybrid epoch 10/15 | train loss 0.3901 acc  88.50% | val loss 0.2474 acc  93.25% | 1.6s
+16:09:32 | INFO    | hybrid epoch 11/15 | train loss 0.3209 acc  91.20% | val loss 0.2924 acc  92.25% | 1.4s
+16:09:33 | INFO    | hybrid epoch 12/15 | train loss 0.2960 acc  91.75% | val loss 0.1316 acc  97.25% | 1.4s
+16:09:34 | INFO    | hybrid epoch 13/15 | train loss 0.2384 acc  94.05% | val loss 0.1208 acc  97.50% | 1.4s
+16:09:36 | INFO    | hybrid epoch 14/15 | train loss 0.2512 acc  93.55% | val loss 0.1160 acc  97.75% | 1.4s
+16:09:37 | INFO    | hybrid epoch 15/15 | train loss 0.2283 acc  94.60% | val loss 0.1118 acc  98.00% | 1.4s
+16:09:37 | INFO    | hybrid | test accuracy 98.32% | macro-F1 0.9830 | 22.2s
+16:09:37 | INFO    | ablation | SEL · L=6 · re-upload · 4 qubits         | val 98.25 ± 0.25 | test 98.52 ± 0.41
+16:09:38 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:09:38 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 16, 'output_scaling': 8, 'head': 24, 'total': 9660}
+16:09:38 | INFO    | hybrid epoch  1/15 | train loss 1.4093 acc  32.20% | val loss 1.1336 acc  52.25% | 0.6s
+16:09:39 | INFO    | hybrid epoch  2/15 | train loss 1.0663 acc  52.40% | val loss 1.0337 acc  55.00% | 0.7s
+16:09:40 | INFO    | hybrid epoch  3/15 | train loss 0.6842 acc  75.85% | val loss 0.4219 acc  92.75% | 0.7s
+16:09:40 | INFO    | hybrid epoch  4/15 | train loss 0.4407 acc  88.80% | val loss 0.3277 acc  93.50% | 0.7s
+16:09:41 | INFO    | hybrid epoch  5/15 | train loss 0.3299 acc  92.05% | val loss 0.2782 acc  94.00% | 0.7s
+16:09:41 | INFO    | hybrid epoch  6/15 | train loss 0.2905 acc  92.75% | val loss 0.1888 acc  95.00% | 0.7s
+16:09:42 | INFO    | hybrid epoch  7/15 | train loss 0.2328 acc  93.80% | val loss 0.1854 acc  96.50% | 0.8s
+16:09:43 | INFO    | hybrid epoch  8/15 | train loss 0.2018 acc  95.80% | val loss 0.1631 acc  96.75% | 0.7s
+16:09:44 | INFO    | hybrid epoch  9/15 | train loss 0.1653 acc  97.20% | val loss 0.1443 acc  96.75% | 0.8s
+16:09:44 | INFO    | hybrid epoch 10/15 | train loss 0.1615 acc  97.15% | val loss 0.1921 acc  96.00% | 0.7s
+16:09:45 | INFO    | hybrid epoch 11/15 | train loss 0.1340 acc  97.95% | val loss 0.1199 acc  98.25% | 0.7s
+16:09:46 | INFO    | hybrid epoch 12/15 | train loss 0.1244 acc  97.75% | val loss 0.0991 acc  98.75% | 0.7s
+16:09:46 | INFO    | hybrid epoch 13/15 | train loss 0.1247 acc  97.60% | val loss 0.1001 acc  98.25% | 0.7s
+16:09:47 | INFO    | hybrid epoch 14/15 | train loss 0.1183 acc  97.90% | val loss 0.1010 acc  98.50% | 0.8s
+16:09:48 | INFO    | hybrid epoch 15/15 | train loss 0.1003 acc  98.55% | val loss 0.0983 acc  98.50% | 0.7s
+16:09:48 | INFO    | hybrid | test accuracy 98.82% | macro-F1 0.9881 | 10.5s
+16:09:48 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:09:48 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 16, 'output_scaling': 8, 'head': 24, 'total': 9660}
+16:09:49 | INFO    | hybrid epoch  1/15 | train loss 1.2668 acc  43.85% | val loss 1.1494 acc  51.25% | 0.7s
+16:09:50 | INFO    | hybrid epoch  2/15 | train loss 0.9252 acc  62.50% | val loss 0.9573 acc  65.50% | 0.8s
+16:09:51 | INFO    | hybrid epoch  3/15 | train loss 0.8013 acc  68.00% | val loss 0.7293 acc  68.25% | 0.7s
+16:09:51 | INFO    | hybrid epoch  4/15 | train loss 0.7150 acc  73.45% | val loss 0.6868 acc  70.25% | 0.7s
+16:09:52 | INFO    | hybrid epoch  5/15 | train loss 0.6208 acc  78.80% | val loss 0.5048 acc  87.00% | 0.7s
+16:09:53 | INFO    | hybrid epoch  6/15 | train loss 0.5673 acc  80.30% | val loss 0.4683 acc  83.25% | 0.6s
+16:09:53 | INFO    | hybrid epoch  7/15 | train loss 0.5348 acc  82.65% | val loss 0.6038 acc  79.50% | 0.7s
+16:09:54 | INFO    | hybrid epoch  8/15 | train loss 0.4544 acc  85.15% | val loss 0.4741 acc  83.25% | 0.7s
+16:09:55 | INFO    | hybrid epoch  9/15 | train loss 0.4543 acc  85.70% | val loss 0.3998 acc  85.25% | 0.7s
+16:09:55 | INFO    | hybrid epoch 10/15 | train loss 0.4234 acc  85.90% | val loss 0.2768 acc  89.75% | 0.7s
+16:09:56 | INFO    | hybrid epoch 11/15 | train loss 0.3851 acc  88.55% | val loss 0.3714 acc  87.75% | 0.7s
+16:09:57 | INFO    | hybrid epoch 12/15 | train loss 0.3884 acc  88.75% | val loss 0.3666 acc  86.75% | 0.7s
+16:09:57 | INFO    | hybrid epoch 13/15 | train loss 0.3562 acc  90.10% | val loss 0.3406 acc  88.25% | 0.7s
+16:09:58 | INFO    | hybrid epoch 14/15 | train loss 0.3640 acc  88.60% | val loss 0.2913 acc  91.50% | 0.7s
+16:09:59 | INFO    | hybrid epoch 15/15 | train loss 0.3420 acc  89.60% | val loss 0.2800 acc  92.00% | 0.7s
+16:09:59 | INFO    | hybrid | test accuracy 92.88% | macro-F1 0.9268 | 10.4s
+16:09:59 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:09:59 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 16, 'output_scaling': 8, 'head': 24, 'total': 9660}
+16:10:00 | INFO    | hybrid epoch  1/15 | train loss 1.3800 acc  33.40% | val loss 1.0407 acc  61.00% | 0.8s
+16:10:01 | INFO    | hybrid epoch  2/15 | train loss 0.9457 acc  63.15% | val loss 0.7116 acc  76.50% | 0.8s
+16:10:01 | INFO    | hybrid epoch  3/15 | train loss 0.6421 acc  82.65% | val loss 0.4748 acc  93.00% | 0.7s
+16:10:02 | INFO    | hybrid epoch  4/15 | train loss 0.4733 acc  90.10% | val loss 0.3539 acc  96.25% | 0.7s
+16:10:03 | INFO    | hybrid epoch  5/15 | train loss 0.3908 acc  91.30% | val loss 0.2626 acc  95.75% | 0.7s
+16:10:03 | INFO    | hybrid epoch  6/15 | train loss 0.2751 acc  94.85% | val loss 0.1825 acc  97.25% | 0.7s
+16:10:04 | INFO    | hybrid epoch  7/15 | train loss 0.2323 acc  95.90% | val loss 0.1401 acc  98.25% | 0.7s
+16:10:05 | INFO    | hybrid epoch  8/15 | train loss 0.2084 acc  96.85% | val loss 0.1211 acc  98.25% | 0.7s
+16:10:05 | INFO    | hybrid epoch  9/15 | train loss 0.1678 acc  97.40% | val loss 0.1103 acc  97.75% | 0.6s
+16:10:06 | INFO    | hybrid epoch 10/15 | train loss 0.1715 acc  97.20% | val loss 0.0930 acc  99.25% | 0.7s
+16:10:07 | INFO    | hybrid epoch 11/15 | train loss 0.1416 acc  97.50% | val loss 0.0865 acc  99.00% | 0.7s
+16:10:08 | INFO    | hybrid epoch 12/15 | train loss 0.1411 acc  97.85% | val loss 0.0749 acc  99.25% | 0.7s
+16:10:08 | INFO    | hybrid epoch 13/15 | train loss 0.1191 acc  98.75% | val loss 0.0715 acc  99.25% | 0.7s
+16:10:09 | INFO    | hybrid epoch 14/15 | train loss 0.1232 acc  98.20% | val loss 0.0683 acc  99.25% | 0.7s
+16:10:10 | INFO    | hybrid epoch 15/15 | train loss 0.1191 acc  98.55% | val loss 0.0643 acc  99.25% | 0.7s
+16:10:10 | INFO    | hybrid | test accuracy 99.09% | macro-F1 0.9908 | 10.3s
+16:10:10 | INFO    | ablation | HEA · L=2 · single enc. · 4 qubits       | val 96.67 ± 4.05 | test 96.93 ± 3.51
+16:10:10 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:10:10 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 32, 'output_scaling': 8, 'head': 40, 'total': 9676}
+16:10:11 | INFO    | hybrid epoch  1/15 | train loss 1.2291 acc  48.20% | val loss 0.9248 acc  65.75% | 0.8s
+16:10:12 | INFO    | hybrid epoch  2/15 | train loss 0.7728 acc  74.10% | val loss 0.5191 acc  83.75% | 1.0s
+16:10:13 | INFO    | hybrid epoch  3/15 | train loss 0.4398 acc  89.45% | val loss 0.3555 acc  90.50% | 0.9s
+16:10:13 | INFO    | hybrid epoch  4/15 | train loss 0.3301 acc  91.70% | val loss 0.2540 acc  94.50% | 0.9s
+16:10:14 | INFO    | hybrid epoch  5/15 | train loss 0.2552 acc  94.30% | val loss 0.4128 acc  85.00% | 0.8s
+16:10:15 | INFO    | hybrid epoch  6/15 | train loss 0.2363 acc  94.50% | val loss 0.1840 acc  96.75% | 0.8s
+16:10:16 | INFO    | hybrid epoch  7/15 | train loss 0.1889 acc  95.60% | val loss 0.1303 acc  96.75% | 0.8s
+16:10:17 | INFO    | hybrid epoch  8/15 | train loss 0.1425 acc  97.00% | val loss 0.1110 acc  97.75% | 0.8s
+16:10:18 | INFO    | hybrid epoch  9/15 | train loss 0.1219 acc  97.75% | val loss 0.1201 acc  96.75% | 0.8s
+16:10:18 | INFO    | hybrid epoch 10/15 | train loss 0.1172 acc  97.50% | val loss 0.0977 acc  98.25% | 0.8s
+16:10:19 | INFO    | hybrid epoch 11/15 | train loss 0.1092 acc  98.00% | val loss 0.0968 acc  97.00% | 0.8s
+16:10:20 | INFO    | hybrid epoch 12/15 | train loss 0.0950 acc  98.30% | val loss 0.1199 acc  97.50% | 0.9s
+16:10:21 | INFO    | hybrid epoch 13/15 | train loss 0.0896 acc  98.30% | val loss 0.0754 acc  98.25% | 0.9s
+16:10:22 | INFO    | hybrid epoch 14/15 | train loss 0.0908 acc  98.30% | val loss 0.0721 acc  98.50% | 0.8s
+16:10:23 | INFO    | hybrid epoch 15/15 | train loss 0.0845 acc  98.25% | val loss 0.0782 acc  98.25% | 0.8s
+16:10:23 | INFO    | hybrid | test accuracy 98.97% | macro-F1 0.9896 | 12.8s
+16:10:23 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:10:23 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 32, 'output_scaling': 8, 'head': 40, 'total': 9676}
+16:10:24 | INFO    | hybrid epoch  1/15 | train loss 1.0919 acc  54.10% | val loss 0.7057 acc  76.00% | 1.0s
+16:10:25 | INFO    | hybrid epoch  2/15 | train loss 0.6821 acc  79.60% | val loss 0.4837 acc  92.25% | 0.9s
+16:10:26 | INFO    | hybrid epoch  3/15 | train loss 0.4392 acc  90.05% | val loss 0.2278 acc  96.00% | 0.9s
+16:10:27 | INFO    | hybrid epoch  4/15 | train loss 0.2903 acc  92.90% | val loss 0.2099 acc  95.50% | 0.8s
+16:10:27 | INFO    | hybrid epoch  5/15 | train loss 0.2559 acc  94.10% | val loss 0.2469 acc  93.00% | 0.8s
+16:10:28 | INFO    | hybrid epoch  6/15 | train loss 0.1769 acc  96.35% | val loss 0.2757 acc  89.75% | 0.8s
+16:10:29 | INFO    | hybrid epoch  7/15 | train loss 0.1739 acc  96.00% | val loss 0.1582 acc  96.00% | 0.8s
+16:10:30 | INFO    | hybrid epoch  8/15 | train loss 0.1550 acc  96.30% | val loss 0.1022 acc  98.25% | 0.8s
+16:10:31 | INFO    | hybrid epoch  9/15 | train loss 0.1239 acc  97.70% | val loss 0.1093 acc  97.50% | 0.8s
+16:10:32 | INFO    | hybrid epoch 10/15 | train loss 0.1015 acc  98.15% | val loss 0.0661 acc  98.75% | 0.9s
+16:10:32 | INFO    | hybrid epoch 11/15 | train loss 0.0865 acc  98.30% | val loss 0.0677 acc  98.75% | 1.0s
+16:10:33 | INFO    | hybrid epoch 12/15 | train loss 0.0955 acc  98.40% | val loss 0.0961 acc  97.50% | 1.0s
+16:10:34 | INFO    | hybrid epoch 13/15 | train loss 0.1059 acc  97.55% | val loss 0.0679 acc  98.75% | 0.9s
+16:10:35 | INFO    | hybrid epoch 14/15 | train loss 0.0809 acc  98.50% | val loss 0.0662 acc  99.00% | 0.8s
+16:10:36 | INFO    | hybrid epoch 15/15 | train loss 0.0775 acc  98.80% | val loss 0.0604 acc  99.25% | 0.8s
+16:10:36 | INFO    | hybrid | test accuracy 99.09% | macro-F1 0.9909 | 13.0s
+16:10:36 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:10:36 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 32, 'output_scaling': 8, 'head': 40, 'total': 9676}
+16:10:37 | INFO    | hybrid epoch  1/15 | train loss 1.1363 acc  50.35% | val loss 1.0369 acc  47.50% | 0.9s
+16:10:38 | INFO    | hybrid epoch  2/15 | train loss 0.7222 acc  72.30% | val loss 0.5887 acc  79.75% | 1.0s
+16:10:39 | INFO    | hybrid epoch  3/15 | train loss 0.5341 acc  81.75% | val loss 0.3108 acc  90.00% | 0.9s
+16:10:40 | INFO    | hybrid epoch  4/15 | train loss 0.3378 acc  90.55% | val loss 0.3682 acc  87.00% | 0.9s
+16:10:41 | INFO    | hybrid epoch  5/15 | train loss 0.2494 acc  93.00% | val loss 0.2123 acc  94.25% | 0.8s
+16:10:42 | INFO    | hybrid epoch  6/15 | train loss 0.2333 acc  93.05% | val loss 0.1409 acc  96.75% | 0.9s
+16:10:43 | INFO    | hybrid epoch  7/15 | train loss 0.2201 acc  93.75% | val loss 0.2169 acc  93.25% | 0.8s
+16:10:43 | INFO    | hybrid epoch  8/15 | train loss 0.2057 acc  94.15% | val loss 0.2530 acc  91.25% | 0.8s
+16:10:44 | INFO    | hybrid epoch  9/15 | train loss 0.1659 acc  95.65% | val loss 0.3627 acc  87.75% | 0.8s
+16:10:45 | INFO    | hybrid epoch 10/15 | train loss 0.1807 acc  94.45% | val loss 0.1787 acc  93.75% | 0.8s
+16:10:46 | INFO    | hybrid epoch 11/15 | train loss 0.1277 acc  96.55% | val loss 0.1999 acc  92.25% | 0.8s
+16:10:47 | INFO    | hybrid epoch 12/15 | train loss 0.1567 acc  95.55% | val loss 0.0745 acc  98.00% | 0.8s
+16:10:48 | INFO    | hybrid epoch 13/15 | train loss 0.1472 acc  96.00% | val loss 0.1557 acc  94.00% | 0.8s
+16:10:48 | INFO    | hybrid epoch 14/15 | train loss 0.1147 acc  97.40% | val loss 0.2019 acc  92.75% | 0.8s
+16:10:49 | INFO    | hybrid epoch 15/15 | train loss 0.1299 acc  96.45% | val loss 0.1999 acc  92.75% | 0.8s
+16:10:49 | INFO    | hybrid | test accuracy 98.41% | macro-F1 0.9843 | 12.8s
+16:10:49 | INFO    | ablation | HEA · L=4 · single enc. · 4 qubits       | val 98.58 ± 0.63 | test 98.82 ± 0.36
+16:10:49 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:10:49 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:10:51 | INFO    | hybrid epoch  1/15 | train loss 1.1388 acc  50.65% | val loss 0.7768 acc  70.00% | 1.0s
+16:10:52 | INFO    | hybrid epoch  2/15 | train loss 0.6059 acc  79.85% | val loss 0.4295 acc  86.25% | 1.1s
+16:10:53 | INFO    | hybrid epoch  3/15 | train loss 0.3184 acc  90.15% | val loss 0.2961 acc  91.00% | 1.0s
+16:10:54 | INFO    | hybrid epoch  4/15 | train loss 0.2398 acc  92.90% | val loss 0.2314 acc  92.00% | 1.0s
+16:10:55 | INFO    | hybrid epoch  5/15 | train loss 0.1779 acc  94.75% | val loss 0.0918 acc  98.25% | 1.0s
+16:10:56 | INFO    | hybrid epoch  6/15 | train loss 0.1317 acc  96.80% | val loss 0.0819 acc  97.25% | 1.0s
+16:10:57 | INFO    | hybrid epoch  7/15 | train loss 0.1178 acc  97.20% | val loss 0.0691 acc  97.75% | 1.0s
+16:10:58 | INFO    | hybrid epoch  8/15 | train loss 0.0903 acc  97.80% | val loss 0.0658 acc  98.00% | 1.0s
+16:10:59 | INFO    | hybrid epoch  9/15 | train loss 0.0785 acc  98.45% | val loss 0.0735 acc  98.50% | 1.0s
+16:11:00 | INFO    | hybrid epoch 10/15 | train loss 0.0688 acc  98.65% | val loss 0.0598 acc  98.50% | 1.1s
+16:11:01 | INFO    | hybrid epoch 11/15 | train loss 0.0595 acc  98.55% | val loss 0.0526 acc  98.75% | 1.1s
+16:11:02 | INFO    | hybrid epoch 12/15 | train loss 0.0559 acc  98.80% | val loss 0.0590 acc  98.25% | 1.1s
+16:11:03 | INFO    | hybrid epoch 13/15 | train loss 0.0419 acc  99.05% | val loss 0.0503 acc  98.75% | 1.0s
+16:11:04 | INFO    | hybrid epoch 14/15 | train loss 0.0392 acc  99.35% | val loss 0.0559 acc  98.50% | 1.0s
+16:11:05 | INFO    | hybrid epoch 15/15 | train loss 0.0411 acc  99.25% | val loss 0.0518 acc  98.50% | 1.1s
+16:11:05 | INFO    | hybrid | test accuracy 99.33% | macro-F1 0.9932 | 15.7s
+16:11:06 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:11:06 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:11:07 | INFO    | hybrid epoch  1/15 | train loss 1.1030 acc  50.30% | val loss 0.8545 acc  71.25% | 1.0s
+16:11:08 | INFO    | hybrid epoch  2/15 | train loss 0.6520 acc  75.35% | val loss 0.5203 acc  83.75% | 1.1s
+16:11:09 | INFO    | hybrid epoch  3/15 | train loss 0.4243 acc  87.15% | val loss 0.2454 acc  94.75% | 1.1s
+16:11:10 | INFO    | hybrid epoch  4/15 | train loss 0.3095 acc  92.05% | val loss 0.2784 acc  91.50% | 1.1s
+16:11:11 | INFO    | hybrid epoch  5/15 | train loss 0.2443 acc  94.00% | val loss 0.3155 acc  90.75% | 1.1s
+16:11:12 | INFO    | hybrid epoch  6/15 | train loss 0.1480 acc  95.90% | val loss 0.2081 acc  94.00% | 1.1s
+16:11:13 | INFO    | hybrid epoch  7/15 | train loss 0.1312 acc  96.75% | val loss 0.0875 acc  97.75% | 1.1s
+16:11:14 | INFO    | hybrid epoch  8/15 | train loss 0.1111 acc  96.90% | val loss 0.0732 acc  98.00% | 1.0s
+16:11:15 | INFO    | hybrid epoch  9/15 | train loss 0.0952 acc  97.00% | val loss 0.1392 acc  95.25% | 1.1s
+16:11:16 | INFO    | hybrid epoch 10/15 | train loss 0.0762 acc  98.00% | val loss 0.0608 acc  98.00% | 1.1s
+16:11:17 | INFO    | hybrid epoch 11/15 | train loss 0.0705 acc  98.25% | val loss 0.1153 acc  96.25% | 1.0s
+16:11:18 | INFO    | hybrid epoch 12/15 | train loss 0.0786 acc  97.75% | val loss 0.0700 acc  98.50% | 1.0s
+16:11:19 | INFO    | hybrid epoch 13/15 | train loss 0.0648 acc  98.30% | val loss 0.0904 acc  97.50% | 1.0s
+16:11:20 | INFO    | hybrid epoch 14/15 | train loss 0.0646 acc  98.45% | val loss 0.0735 acc  98.25% | 1.0s
+16:11:22 | INFO    | hybrid epoch 15/15 | train loss 0.0550 acc  98.65% | val loss 0.0706 acc  98.25% | 1.1s
+16:11:22 | INFO    | hybrid | test accuracy 98.97% | macro-F1 0.9897 | 16.0s
+16:11:22 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:11:22 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:11:23 | INFO    | hybrid epoch  1/15 | train loss 1.1947 acc  45.35% | val loss 0.9041 acc  59.25% | 1.1s
+16:11:24 | INFO    | hybrid epoch  2/15 | train loss 0.6521 acc  70.80% | val loss 0.4655 acc  86.25% | 1.1s
+16:11:25 | INFO    | hybrid epoch  3/15 | train loss 0.4209 acc  88.60% | val loss 0.2440 acc  96.50% | 1.0s
+16:11:26 | INFO    | hybrid epoch  4/15 | train loss 0.2498 acc  94.50% | val loss 0.2267 acc  96.25% | 1.0s
+16:11:27 | INFO    | hybrid epoch  5/15 | train loss 0.1853 acc  95.25% | val loss 0.1374 acc  96.75% | 1.0s
+16:11:28 | INFO    | hybrid epoch  6/15 | train loss 0.1399 acc  97.20% | val loss 0.0980 acc  98.75% | 1.0s
+16:11:29 | INFO    | hybrid epoch  7/15 | train loss 0.1198 acc  97.60% | val loss 0.0912 acc  98.25% | 1.0s
+16:11:30 | INFO    | hybrid epoch  8/15 | train loss 0.1061 acc  97.55% | val loss 0.0960 acc  98.00% | 1.0s
+16:11:31 | INFO    | hybrid epoch  9/15 | train loss 0.0892 acc  97.85% | val loss 0.0851 acc  98.50% | 1.1s
+16:11:32 | INFO    | hybrid epoch 10/15 | train loss 0.0826 acc  97.90% | val loss 0.0678 acc  99.00% | 1.1s
+16:11:33 | INFO    | hybrid epoch 11/15 | train loss 0.0601 acc  98.55% | val loss 0.0448 acc  99.25% | 1.0s
+16:11:35 | INFO    | hybrid epoch 12/15 | train loss 0.0490 acc  99.00% | val loss 0.0506 acc  98.75% | 1.0s
+16:11:36 | INFO    | hybrid epoch 13/15 | train loss 0.0481 acc  99.05% | val loss 0.0453 acc  99.00% | 1.0s
+16:11:37 | INFO    | hybrid epoch 14/15 | train loss 0.0434 acc  99.45% | val loss 0.0384 acc  99.00% | 1.0s
+16:11:38 | INFO    | hybrid epoch 15/15 | train loss 0.0387 acc  99.30% | val loss 0.0371 acc  99.25% | 1.0s
+16:11:38 | INFO    | hybrid | test accuracy 99.13% | macro-F1 0.9912 | 15.6s
+16:11:38 | INFO    | ablation | HEA · L=6 · single enc. · 4 qubits       | val 98.83 ± 0.38 | test 99.14 ± 0.18
+16:11:38 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:11:38 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 16, 'output_scaling': 8, 'head': 24, 'total': 9660}
+16:11:39 | INFO    | hybrid epoch  1/15 | train loss 1.3302 acc  36.85% | val loss 1.1132 acc  48.75% | 0.7s
+16:11:40 | INFO    | hybrid epoch  2/15 | train loss 1.0793 acc  49.25% | val loss 1.0828 acc  48.50% | 0.8s
+16:11:40 | INFO    | hybrid epoch  3/15 | train loss 0.9588 acc  57.90% | val loss 0.7531 acc  76.75% | 0.7s
+16:11:41 | INFO    | hybrid epoch  4/15 | train loss 0.7646 acc  72.45% | val loss 0.6315 acc  80.75% | 0.7s
+16:11:42 | INFO    | hybrid epoch  5/15 | train loss 0.6410 acc  80.55% | val loss 0.5361 acc  85.25% | 0.7s
+16:11:42 | INFO    | hybrid epoch  6/15 | train loss 0.5484 acc  85.65% | val loss 0.5098 acc  90.25% | 0.7s
+16:11:43 | INFO    | hybrid epoch  7/15 | train loss 0.4680 acc  88.15% | val loss 0.4705 acc  85.00% | 0.8s
+16:11:44 | INFO    | hybrid epoch  8/15 | train loss 0.4281 acc  87.90% | val loss 0.3487 acc  90.00% | 0.7s
+16:11:45 | INFO    | hybrid epoch  9/15 | train loss 0.3982 acc  88.90% | val loss 0.3409 acc  91.75% | 0.7s
+16:11:45 | INFO    | hybrid epoch 10/15 | train loss 0.3682 acc  89.60% | val loss 0.4468 acc  87.50% | 0.7s
+16:11:46 | INFO    | hybrid epoch 11/15 | train loss 0.3425 acc  90.05% | val loss 0.2517 acc  93.50% | 0.7s
+16:11:47 | INFO    | hybrid epoch 12/15 | train loss 0.3203 acc  90.95% | val loss 0.2508 acc  95.00% | 0.7s
+16:11:47 | INFO    | hybrid epoch 13/15 | train loss 0.3067 acc  91.30% | val loss 0.1964 acc  95.75% | 0.7s
+16:11:48 | INFO    | hybrid epoch 14/15 | train loss 0.3047 acc  91.80% | val loss 0.2297 acc  95.75% | 0.7s
+16:11:49 | INFO    | hybrid epoch 15/15 | train loss 0.2934 acc  92.10% | val loss 0.2186 acc  95.50% | 0.7s
+16:11:49 | INFO    | hybrid | test accuracy 97.33% | macro-F1 0.9729 | 10.7s
+16:11:49 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:11:49 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 16, 'output_scaling': 8, 'head': 24, 'total': 9660}
+16:11:50 | INFO    | hybrid epoch  1/15 | train loss 1.2968 acc  39.55% | val loss 0.9840 acc  61.00% | 0.7s
+16:11:51 | INFO    | hybrid epoch  2/15 | train loss 0.9857 acc  57.20% | val loss 0.8553 acc  63.25% | 0.8s
+16:11:51 | INFO    | hybrid epoch  3/15 | train loss 0.8022 acc  66.00% | val loss 0.7510 acc  65.25% | 0.7s
+16:11:52 | INFO    | hybrid epoch  4/15 | train loss 0.6728 acc  73.90% | val loss 0.6230 acc  74.75% | 0.7s
+16:11:53 | INFO    | hybrid epoch  5/15 | train loss 0.5186 acc  86.45% | val loss 0.3412 acc  94.75% | 0.7s
+16:11:54 | INFO    | hybrid epoch  6/15 | train loss 0.4136 acc  90.60% | val loss 0.3183 acc  93.50% | 0.8s
+16:11:54 | INFO    | hybrid epoch  7/15 | train loss 0.3736 acc  90.85% | val loss 0.3224 acc  91.50% | 0.7s
+16:11:55 | INFO    | hybrid epoch  8/15 | train loss 0.3326 acc  92.00% | val loss 0.2875 acc  93.25% | 0.8s
+16:11:56 | INFO    | hybrid epoch  9/15 | train loss 0.3012 acc  93.25% | val loss 0.3570 acc  88.50% | 0.8s
+16:11:57 | INFO    | hybrid epoch 10/15 | train loss 0.2435 acc  95.35% | val loss 0.1921 acc  96.00% | 0.7s
+16:11:57 | INFO    | hybrid epoch 11/15 | train loss 0.2282 acc  95.70% | val loss 0.2320 acc  94.25% | 0.9s
+16:11:58 | INFO    | hybrid epoch 12/15 | train loss 0.2410 acc  95.15% | val loss 0.1963 acc  95.50% | 0.8s
+16:11:59 | INFO    | hybrid epoch 13/15 | train loss 0.2117 acc  96.70% | val loss 0.2018 acc  95.50% | 0.8s
+16:12:00 | INFO    | hybrid epoch 14/15 | train loss 0.2139 acc  96.05% | val loss 0.1898 acc  95.25% | 0.8s
+16:12:01 | INFO    | hybrid epoch 15/15 | train loss 0.2166 acc  95.75% | val loss 0.1794 acc  96.25% | 0.8s
+16:12:01 | INFO    | hybrid | test accuracy 97.88% | macro-F1 0.9784 | 11.6s
+16:12:01 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:12:01 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 16, 'output_scaling': 8, 'head': 24, 'total': 9660}
+16:12:02 | INFO    | hybrid epoch  1/15 | train loss 1.3354 acc  34.85% | val loss 1.1595 acc  47.25% | 0.8s
+16:12:03 | INFO    | hybrid epoch  2/15 | train loss 1.0927 acc  55.30% | val loss 0.9147 acc  69.00% | 1.0s
+16:12:04 | INFO    | hybrid epoch  3/15 | train loss 0.8888 acc  66.30% | val loss 0.7213 acc  78.75% | 0.9s
+16:12:05 | INFO    | hybrid epoch  4/15 | train loss 0.7372 acc  77.05% | val loss 0.6318 acc  83.75% | 0.8s
+16:12:05 | INFO    | hybrid epoch  5/15 | train loss 0.5553 acc  86.75% | val loss 0.4098 acc  94.00% | 0.7s
+16:12:06 | INFO    | hybrid epoch  6/15 | train loss 0.4810 acc  88.05% | val loss 0.3003 acc  94.75% | 0.7s
+16:12:07 | INFO    | hybrid epoch  7/15 | train loss 0.4371 acc  89.10% | val loss 0.4141 acc  88.25% | 1.1s
+16:12:09 | INFO    | hybrid epoch  8/15 | train loss 0.3429 acc  92.30% | val loss 0.1709 acc  97.50% | 1.6s
+16:12:09 | INFO    | hybrid epoch  9/15 | train loss 0.2895 acc  93.65% | val loss 0.1722 acc  97.25% | 0.8s
+16:12:10 | INFO    | hybrid epoch 10/15 | train loss 0.2809 acc  93.00% | val loss 0.1390 acc  96.75% | 0.7s
+16:12:11 | INFO    | hybrid epoch 11/15 | train loss 0.2392 acc  94.85% | val loss 0.1114 acc  97.75% | 0.8s
+16:12:12 | INFO    | hybrid epoch 12/15 | train loss 0.2094 acc  95.70% | val loss 0.1147 acc  97.75% | 0.7s
+16:12:12 | INFO    | hybrid epoch 13/15 | train loss 0.2018 acc  95.10% | val loss 0.1224 acc  97.25% | 0.9s
+16:12:13 | INFO    | hybrid epoch 14/15 | train loss 0.1955 acc  95.55% | val loss 0.1087 acc  98.50% | 0.8s
+16:12:14 | INFO    | hybrid epoch 15/15 | train loss 0.2035 acc  94.50% | val loss 0.1003 acc  98.75% | 0.8s
+16:12:14 | INFO    | hybrid | test accuracy 98.58% | macro-F1 0.9857 | 13.0s
+16:12:14 | INFO    | ablation | HEA · L=2 · re-upload · 4 qubits         | val 96.92 ± 1.61 | test 97.93 ± 0.63
+16:12:15 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:12:15 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 32, 'output_scaling': 8, 'head': 40, 'total': 9676}
+16:12:16 | INFO    | hybrid epoch  1/15 | train loss 1.3606 acc  35.75% | val loss 1.2097 acc  35.75% | 1.1s
+16:12:17 | INFO    | hybrid epoch  2/15 | train loss 1.0913 acc  50.40% | val loss 0.9236 acc  58.50% | 1.1s
+16:12:18 | INFO    | hybrid epoch  3/15 | train loss 0.9563 acc  58.30% | val loss 0.8231 acc  70.00% | 1.0s
+16:12:19 | INFO    | hybrid epoch  4/15 | train loss 0.8192 acc  68.30% | val loss 0.7341 acc  73.25% | 0.9s
+16:12:20 | INFO    | hybrid epoch  5/15 | train loss 0.6651 acc  79.65% | val loss 0.8055 acc  69.00% | 0.9s
+16:12:21 | INFO    | hybrid epoch  6/15 | train loss 0.5969 acc  82.40% | val loss 0.4537 acc  89.50% | 1.0s
+16:12:22 | INFO    | hybrid epoch  7/15 | train loss 0.4996 acc  85.95% | val loss 0.3148 acc  93.00% | 1.1s
+16:12:23 | INFO    | hybrid epoch  8/15 | train loss 0.4356 acc  86.90% | val loss 0.2856 acc  93.50% | 1.0s
+16:12:24 | INFO    | hybrid epoch  9/15 | train loss 0.3967 acc  88.95% | val loss 0.3986 acc  87.00% | 1.0s
+16:12:25 | INFO    | hybrid epoch 10/15 | train loss 0.3500 acc  90.50% | val loss 0.2186 acc  94.25% | 1.0s
+16:12:26 | INFO    | hybrid epoch 11/15 | train loss 0.2923 acc  93.45% | val loss 0.2198 acc  93.75% | 1.0s
+16:12:27 | INFO    | hybrid epoch 12/15 | train loss 0.2792 acc  92.85% | val loss 0.1960 acc  95.00% | 1.0s
+16:12:28 | INFO    | hybrid epoch 13/15 | train loss 0.2500 acc  94.20% | val loss 0.2318 acc  93.50% | 1.0s
+16:12:29 | INFO    | hybrid epoch 14/15 | train loss 0.2509 acc  94.05% | val loss 0.1764 acc  94.50% | 1.0s
+16:12:30 | INFO    | hybrid epoch 15/15 | train loss 0.2559 acc  94.35% | val loss 0.1906 acc  94.50% | 0.9s
+16:12:30 | INFO    | hybrid | test accuracy 97.23% | macro-F1 0.9720 | 15.0s
+16:12:30 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:12:30 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 32, 'output_scaling': 8, 'head': 40, 'total': 9676}
+16:12:31 | INFO    | hybrid epoch  1/15 | train loss 1.2467 acc  41.50% | val loss 1.1331 acc  43.00% | 1.0s
+16:12:32 | INFO    | hybrid epoch  2/15 | train loss 0.9447 acc  59.45% | val loss 0.8291 acc  70.75% | 1.0s
+16:12:33 | INFO    | hybrid epoch  3/15 | train loss 0.8223 acc  67.90% | val loss 0.7267 acc  78.75% | 1.1s
+16:12:34 | INFO    | hybrid epoch  4/15 | train loss 0.7218 acc  73.70% | val loss 0.8195 acc  62.00% | 0.9s
+16:12:35 | INFO    | hybrid epoch  5/15 | train loss 0.6989 acc  75.95% | val loss 0.5502 acc  79.50% | 0.9s
+16:12:36 | INFO    | hybrid epoch  6/15 | train loss 0.5823 acc  81.10% | val loss 0.4467 acc  88.75% | 0.9s
+16:12:37 | INFO    | hybrid epoch  7/15 | train loss 0.5730 acc  81.25% | val loss 0.7061 acc  73.75% | 0.9s
+16:12:38 | INFO    | hybrid epoch  8/15 | train loss 0.5276 acc  82.05% | val loss 0.3587 acc  90.00% | 0.9s
+16:12:39 | INFO    | hybrid epoch  9/15 | train loss 0.4440 acc  86.70% | val loss 0.5197 acc  83.75% | 0.9s
+16:12:40 | INFO    | hybrid epoch 10/15 | train loss 0.3825 acc  88.70% | val loss 0.2683 acc  94.75% | 1.0s
+16:12:41 | INFO    | hybrid epoch 11/15 | train loss 0.3965 acc  88.40% | val loss 0.2636 acc  93.75% | 1.0s
+16:12:41 | INFO    | hybrid epoch 12/15 | train loss 0.3801 acc  88.20% | val loss 0.2452 acc  94.00% | 0.9s
+16:12:42 | INFO    | hybrid epoch 13/15 | train loss 0.3259 acc  90.90% | val loss 0.3001 acc  92.75% | 0.9s
+16:12:43 | INFO    | hybrid epoch 14/15 | train loss 0.3274 acc  91.25% | val loss 0.3264 acc  92.00% | 0.9s
+16:12:44 | INFO    | hybrid epoch 15/15 | train loss 0.3378 acc  90.85% | val loss 0.2496 acc  94.50% | 0.9s
+16:12:45 | INFO    | hybrid | test accuracy 96.01% | macro-F1 0.9592 | 14.3s
+16:12:45 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:12:45 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 32, 'output_scaling': 8, 'head': 40, 'total': 9676}
+16:12:46 | INFO    | hybrid epoch  1/15 | train loss 1.3145 acc  39.50% | val loss 1.1995 acc  38.75% | 1.0s
+16:12:47 | INFO    | hybrid epoch  2/15 | train loss 0.9992 acc  58.25% | val loss 0.7919 acc  76.50% | 1.0s
+16:12:48 | INFO    | hybrid epoch  3/15 | train loss 0.8628 acc  69.05% | val loss 0.6408 acc  86.25% | 0.9s
+16:12:49 | INFO    | hybrid epoch  4/15 | train loss 0.7268 acc  77.70% | val loss 1.0226 acc  55.00% | 0.9s
+16:12:50 | INFO    | hybrid epoch  5/15 | train loss 0.6412 acc  80.30% | val loss 0.4642 acc  92.50% | 1.0s
+16:12:50 | INFO    | hybrid epoch  6/15 | train loss 0.5021 acc  86.65% | val loss 0.4331 acc  90.50% | 0.9s
+16:12:51 | INFO    | hybrid epoch  7/15 | train loss 0.4059 acc  89.65% | val loss 0.6642 acc  78.00% | 0.9s
+16:12:52 | INFO    | hybrid epoch  8/15 | train loss 0.3625 acc  90.55% | val loss 0.2250 acc  96.50% | 0.9s
+16:12:53 | INFO    | hybrid epoch  9/15 | train loss 0.2876 acc  92.85% | val loss 0.1839 acc  97.25% | 1.0s
+16:12:54 | INFO    | hybrid epoch 10/15 | train loss 0.2700 acc  93.90% | val loss 0.2181 acc  96.25% | 1.0s
+16:12:55 | INFO    | hybrid epoch 11/15 | train loss 0.2496 acc  94.80% | val loss 0.1743 acc  96.50% | 1.0s
+16:12:56 | INFO    | hybrid epoch 12/15 | train loss 0.2467 acc  94.20% | val loss 0.1635 acc  97.00% | 1.0s
+16:12:57 | INFO    | hybrid epoch 13/15 | train loss 0.2406 acc  94.20% | val loss 0.1510 acc  97.25% | 1.0s
+16:12:58 | INFO    | hybrid epoch 14/15 | train loss 0.2300 acc  95.25% | val loss 0.1411 acc  97.50% | 0.9s
+16:12:59 | INFO    | hybrid epoch 15/15 | train loss 0.1988 acc  96.05% | val loss 0.1375 acc  98.00% | 1.0s
+16:12:59 | INFO    | hybrid | test accuracy 98.27% | macro-F1 0.9824 | 14.4s
+16:12:59 | INFO    | ablation | HEA · L=4 · re-upload · 4 qubits         | val 95.92 ± 1.81 | test 97.17 ± 1.13
+16:12:59 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:12:59 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:13:01 | INFO    | hybrid epoch  1/15 | train loss 1.3849 acc  33.05% | val loss 1.1909 acc  47.75% | 1.4s
+16:13:02 | INFO    | hybrid epoch  2/15 | train loss 1.2001 acc  44.30% | val loss 1.0920 acc  49.50% | 1.3s
+16:13:03 | INFO    | hybrid epoch  3/15 | train loss 1.0083 acc  55.50% | val loss 0.8816 acc  62.75% | 1.3s
+16:13:05 | INFO    | hybrid epoch  4/15 | train loss 0.8636 acc  61.35% | val loss 0.7575 acc  66.25% | 1.2s
+16:13:06 | INFO    | hybrid epoch  5/15 | train loss 0.7673 acc  66.45% | val loss 0.6197 acc  80.25% | 1.2s
+16:13:07 | INFO    | hybrid epoch  6/15 | train loss 0.7029 acc  71.55% | val loss 0.6882 acc  68.00% | 1.3s
+16:13:08 | INFO    | hybrid epoch  7/15 | train loss 0.6633 acc  74.20% | val loss 0.5670 acc  80.25% | 1.2s
+16:13:10 | INFO    | hybrid epoch  8/15 | train loss 0.6180 acc  78.15% | val loss 0.5469 acc  76.25% | 1.3s
+16:13:11 | INFO    | hybrid epoch  9/15 | train loss 0.5816 acc  78.20% | val loss 0.5998 acc  83.50% | 1.3s
+16:13:12 | INFO    | hybrid epoch 10/15 | train loss 0.5505 acc  82.10% | val loss 0.6022 acc  79.75% | 1.4s
+16:13:14 | INFO    | hybrid epoch 11/15 | train loss 0.5149 acc  83.50% | val loss 0.5180 acc  86.00% | 1.3s
+16:13:15 | INFO    | hybrid epoch 12/15 | train loss 0.4843 acc  84.60% | val loss 0.3458 acc  91.75% | 1.3s
+16:13:16 | INFO    | hybrid epoch 13/15 | train loss 0.4475 acc  86.10% | val loss 0.2922 acc  93.75% | 1.3s
+16:13:18 | INFO    | hybrid epoch 14/15 | train loss 0.4478 acc  85.95% | val loss 0.2893 acc  93.50% | 1.5s
+16:13:19 | INFO    | hybrid epoch 15/15 | train loss 0.4578 acc  85.70% | val loss 0.3018 acc  93.75% | 1.5s
+16:13:20 | INFO    | hybrid | test accuracy 94.71% | macro-F1 0.9462 | 19.7s
+16:13:20 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:13:20 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:13:21 | INFO    | hybrid epoch  1/15 | train loss 1.3394 acc  36.60% | val loss 1.0736 acc  54.25% | 1.4s
+16:13:22 | INFO    | hybrid epoch  2/15 | train loss 1.1156 acc  49.80% | val loss 0.9025 acc  60.25% | 1.3s
+16:13:24 | INFO    | hybrid epoch  3/15 | train loss 0.9412 acc  58.80% | val loss 1.0318 acc  49.50% | 1.3s
+16:13:25 | INFO    | hybrid epoch  4/15 | train loss 0.8146 acc  69.25% | val loss 0.8351 acc  66.25% | 1.3s
+16:13:26 | INFO    | hybrid epoch  5/15 | train loss 0.7281 acc  74.75% | val loss 0.5712 acc  86.25% | 1.3s
+16:13:28 | INFO    | hybrid epoch  6/15 | train loss 0.6283 acc  80.25% | val loss 0.4578 acc  91.00% | 1.3s
+16:13:29 | INFO    | hybrid epoch  7/15 | train loss 0.5495 acc  83.60% | val loss 0.3654 acc  92.25% | 1.2s
+16:13:30 | INFO    | hybrid epoch  8/15 | train loss 0.5399 acc  83.85% | val loss 0.4183 acc  89.50% | 1.3s
+16:13:31 | INFO    | hybrid epoch  9/15 | train loss 0.4482 acc  86.85% | val loss 0.6686 acc  72.25% | 1.3s
+16:13:33 | INFO    | hybrid epoch 10/15 | train loss 0.4301 acc  87.05% | val loss 0.3181 acc  93.50% | 1.3s
+16:13:34 | INFO    | hybrid epoch 11/15 | train loss 0.3726 acc  90.10% | val loss 0.2962 acc  93.25% | 1.3s
+16:13:35 | INFO    | hybrid epoch 12/15 | train loss 0.3716 acc  90.55% | val loss 0.2876 acc  92.00% | 1.3s
+16:13:36 | INFO    | hybrid epoch 13/15 | train loss 0.3424 acc  91.85% | val loss 0.2770 acc  92.25% | 1.3s
+16:13:38 | INFO    | hybrid epoch 14/15 | train loss 0.3310 acc  91.80% | val loss 0.3224 acc  90.75% | 1.3s
+16:13:39 | INFO    | hybrid epoch 15/15 | train loss 0.3179 acc  91.85% | val loss 0.2623 acc  93.50% | 1.3s
+16:13:39 | INFO    | hybrid | test accuracy 94.64% | macro-F1 0.9450 | 19.3s
+16:13:39 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:13:39 | INFO    | hybrid | parameters {'feature_extractor': 9636, 'quantum_circuit': 48, 'output_scaling': 8, 'head': 56, 'total': 9692}
+16:13:41 | INFO    | hybrid epoch  1/15 | train loss 1.4374 acc  27.40% | val loss 1.3938 acc  31.00% | 1.5s
+16:13:42 | INFO    | hybrid epoch  2/15 | train loss 1.3402 acc  36.70% | val loss 1.2363 acc  48.00% | 1.3s
+16:13:44 | INFO    | hybrid epoch  3/15 | train loss 1.2342 acc  44.60% | val loss 1.4072 acc  26.25% | 1.3s
+16:13:45 | INFO    | hybrid epoch  4/15 | train loss 1.0500 acc  56.60% | val loss 0.7835 acc  71.25% | 1.3s
+16:13:46 | INFO    | hybrid epoch  5/15 | train loss 0.7925 acc  67.30% | val loss 0.6982 acc  70.50% | 1.3s
+16:13:47 | INFO    | hybrid epoch  6/15 | train loss 0.7068 acc  71.15% | val loss 1.3361 acc  43.25% | 1.3s
+16:13:49 | INFO    | hybrid epoch  7/15 | train loss 0.5907 acc  80.10% | val loss 0.9737 acc  55.75% | 1.3s
+16:13:50 | INFO    | hybrid epoch  8/15 | train loss 0.5000 acc  85.55% | val loss 0.2936 acc  93.00% | 1.3s
+16:13:51 | INFO    | hybrid epoch  9/15 | train loss 0.3957 acc  89.60% | val loss 0.2979 acc  94.50% | 1.3s
+16:13:53 | INFO    | hybrid epoch 10/15 | train loss 0.3767 acc  89.25% | val loss 0.4409 acc  86.50% | 1.3s
+16:13:54 | INFO    | hybrid epoch 11/15 | train loss 0.3375 acc  90.05% | val loss 0.2022 acc  96.50% | 1.3s
+16:13:55 | INFO    | hybrid epoch 12/15 | train loss 0.3180 acc  91.45% | val loss 0.1946 acc  96.50% | 1.3s
+16:13:56 | INFO    | hybrid epoch 13/15 | train loss 0.3193 acc  90.75% | val loss 0.1537 acc  97.25% | 1.3s
+16:13:58 | INFO    | hybrid epoch 14/15 | train loss 0.2768 acc  92.65% | val loss 0.1588 acc  97.25% | 1.4s
+16:13:59 | INFO    | hybrid epoch 15/15 | train loss 0.2759 acc  92.60% | val loss 0.1326 acc  97.50% | 1.3s
+16:13:59 | INFO    | hybrid | test accuracy 97.69% | macro-F1 0.9767 | 19.6s
+16:13:59 | INFO    | ablation | HEA · L=6 · re-upload · 4 qubits         | val 94.92 ± 2.24 | test 95.68 ± 1.74
+16:14:00 | INFO    | seed 0 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:14:00 | INFO    | hybrid | parameters {'feature_extractor': 9776, 'quantum_circuit': 96, 'output_scaling': 8, 'head': 104, 'total': 9880}
+16:14:02 | INFO    | hybrid epoch  1/15 | train loss 1.2001 acc  41.60% | val loss 0.9659 acc  49.50% | 2.0s
+16:14:03 | INFO    | hybrid epoch  2/15 | train loss 0.9075 acc  63.05% | val loss 0.8540 acc  68.00% | 1.9s
+16:14:05 | INFO    | hybrid epoch  3/15 | train loss 0.7213 acc  75.30% | val loss 0.6351 acc  80.00% | 2.0s
+16:14:07 | INFO    | hybrid epoch  4/15 | train loss 0.5731 acc  82.80% | val loss 0.4061 acc  87.25% | 1.9s
+16:14:09 | INFO    | hybrid epoch  5/15 | train loss 0.4547 acc  87.40% | val loss 0.3601 acc  92.00% | 2.0s
+16:14:11 | INFO    | hybrid epoch  6/15 | train loss 0.3679 acc  90.60% | val loss 0.2757 acc  94.00% | 1.9s
+16:14:13 | INFO    | hybrid epoch  7/15 | train loss 0.2950 acc  93.20% | val loss 0.2330 acc  94.00% | 1.9s
+16:14:15 | INFO    | hybrid epoch  8/15 | train loss 0.2750 acc  93.25% | val loss 0.3927 acc  87.25% | 1.9s
+16:14:17 | INFO    | hybrid epoch  9/15 | train loss 0.2425 acc  94.35% | val loss 0.2374 acc  95.75% | 1.9s
+16:14:19 | INFO    | hybrid epoch 10/15 | train loss 0.2137 acc  94.85% | val loss 0.1457 acc  97.25% | 1.9s
+16:14:21 | INFO    | hybrid epoch 11/15 | train loss 0.1925 acc  95.20% | val loss 0.1474 acc  97.25% | 1.9s
+16:14:23 | INFO    | hybrid epoch 12/15 | train loss 0.1701 acc  96.40% | val loss 0.1158 acc  97.50% | 1.9s
+16:14:25 | INFO    | hybrid epoch 13/15 | train loss 0.1670 acc  96.30% | val loss 0.1226 acc  98.00% | 2.0s
+16:14:26 | INFO    | hybrid epoch 14/15 | train loss 0.1675 acc  96.05% | val loss 0.1123 acc  97.75% | 1.9s
+16:14:28 | INFO    | hybrid epoch 15/15 | train loss 0.1528 acc  96.60% | val loss 0.1195 acc  97.50% | 1.9s
+16:14:29 | INFO    | hybrid | test accuracy 97.93% | macro-F1 0.9789 | 28.7s
+16:14:29 | INFO    | seed 1 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:14:29 | INFO    | hybrid | parameters {'feature_extractor': 9776, 'quantum_circuit': 96, 'output_scaling': 8, 'head': 104, 'total': 9880}
+16:14:31 | INFO    | hybrid epoch  1/15 | train loss 1.3098 acc  38.90% | val loss 1.1885 acc  52.25% | 2.0s
+16:14:33 | INFO    | hybrid epoch  2/15 | train loss 0.9586 acc  57.95% | val loss 0.7874 acc  70.50% | 1.9s
+16:14:35 | INFO    | hybrid epoch  3/15 | train loss 0.7511 acc  65.30% | val loss 0.8646 acc  63.25% | 1.9s
+16:14:37 | INFO    | hybrid epoch  4/15 | train loss 0.5524 acc  79.90% | val loss 0.4752 acc  90.50% | 1.9s
+16:14:39 | INFO    | hybrid epoch  5/15 | train loss 0.3963 acc  87.30% | val loss 0.4240 acc  87.50% | 1.9s
+16:14:40 | INFO    | hybrid epoch  6/15 | train loss 0.2519 acc  93.05% | val loss 0.1049 acc  97.50% | 1.9s
+16:14:42 | INFO    | hybrid epoch  7/15 | train loss 0.2207 acc  94.00% | val loss 0.0909 acc  98.25% | 1.9s
+16:14:44 | INFO    | hybrid epoch  8/15 | train loss 0.2107 acc  93.75% | val loss 0.0752 acc  98.50% | 1.9s
+16:14:46 | INFO    | hybrid epoch  9/15 | train loss 0.1750 acc  95.25% | val loss 0.1264 acc  98.00% | 1.9s
+16:14:48 | INFO    | hybrid epoch 10/15 | train loss 0.1590 acc  95.55% | val loss 0.2354 acc  92.75% | 1.9s
+16:14:50 | INFO    | hybrid epoch 11/15 | train loss 0.1419 acc  95.55% | val loss 0.1791 acc  94.25% | 2.0s
+16:14:52 | INFO    | hybrid epoch 12/15 | train loss 0.1436 acc  95.50% | val loss 0.0581 acc  98.00% | 1.9s
+16:14:54 | INFO    | hybrid epoch 13/15 | train loss 0.1329 acc  95.90% | val loss 0.0916 acc  98.25% | 1.9s
+16:14:56 | INFO    | hybrid epoch 14/15 | train loss 0.1409 acc  96.25% | val loss 0.0755 acc  98.50% | 1.9s
+16:14:58 | INFO    | hybrid epoch 15/15 | train loss 0.1377 acc  95.40% | val loss 0.1099 acc  96.75% | 1.9s
+16:14:58 | INFO    | hybrid | test accuracy 98.99% | macro-F1 0.9898 | 28.6s
+16:14:58 | INFO    | seed 2 | mnist | classes ['0', '1', '2', '3'] | train 2000 / val 400 / test 4157
+16:14:58 | INFO    | hybrid | parameters {'feature_extractor': 9776, 'quantum_circuit': 96, 'output_scaling': 8, 'head': 104, 'total': 9880}
+16:15:00 | INFO    | hybrid epoch  1/15 | train loss 1.3391 acc  33.95% | val loss 1.5024 acc  11.50% | 2.1s
+16:15:02 | INFO    | hybrid epoch  2/15 | train loss 1.0948 acc  49.80% | val loss 0.9804 acc  54.25% | 1.9s
+16:15:04 | INFO    | hybrid epoch  3/15 | train loss 0.7047 acc  76.75% | val loss 0.4556 acc  85.50% | 1.9s
+16:15:06 | INFO    | hybrid epoch  4/15 | train loss 0.4737 acc  85.65% | val loss 0.5803 acc  80.25% | 1.9s
+16:15:08 | INFO    | hybrid epoch  5/15 | train loss 0.3971 acc  87.55% | val loss 0.3765 acc  85.25% | 2.0s
+16:15:10 | INFO    | hybrid epoch  6/15 | train loss 0.3575 acc  89.75% | val loss 0.1069 acc  96.75% | 2.0s
+16:15:12 | INFO    | hybrid epoch  7/15 | train loss 0.3475 acc  90.60% | val loss 0.1696 acc  95.25% | 1.9s
+16:15:14 | INFO    | hybrid epoch  8/15 | train loss 0.3066 acc  91.75% | val loss 0.1865 acc  93.75% | 1.9s
+16:15:16 | INFO    | hybrid epoch  9/15 | train loss 0.2832 acc  91.95% | val loss 0.2683 acc  92.50% | 1.9s
+16:15:18 | INFO    | hybrid epoch 10/15 | train loss 0.3027 acc  91.90% | val loss 0.3377 acc  88.00% | 1.9s
+16:15:20 | INFO    | hybrid epoch 11/15 | train loss 0.2828 acc  92.20% | val loss 0.1489 acc  96.25% | 1.9s
+16:15:21 | INFO    | hybrid epoch 12/15 | train loss 0.2371 acc  93.60% | val loss 0.1313 acc  96.75% | 1.9s
+16:15:23 | INFO    | hybrid epoch 13/15 | train loss 0.2137 acc  94.70% | val loss 0.2176 acc  93.50% | 2.0s
+16:15:25 | INFO    | hybrid epoch 14/15 | train loss 0.2183 acc  94.30% | val loss 0.2099 acc  93.75% | 1.9s
+16:15:27 | INFO    | hybrid epoch 15/15 | train loss 0.2133 acc  94.75% | val loss 0.1844 acc  94.50% | 1.9s
+16:15:28 | INFO    | hybrid | test accuracy 97.38% | macro-F1 0.9734 | 29.0s
+16:15:28 | INFO    | ablation | SEL · L=4 · single enc. · 8 qubits       | val 97.75 ± 0.90 | test 98.10 ± 0.82

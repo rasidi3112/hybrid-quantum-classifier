@@ -1,0 +1,445 @@
+{
+  "base_config": {
+    "dataset": "mnist",
+    "classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "n_train_per_class": 500,
+    "n_val_per_class": 100,
+    "n_test_per_class": null,
+    "batch_size": 32,
+    "epochs": 15,
+    "lr": 0.01,
+    "quantum_lr": 0.05,
+    "weight_decay": 0.0001,
+    "n_features": 4,
+    "n_layers": 2,
+    "ansatz": "strongly_entangling",
+    "reupload": false,
+    "diff_method": "backprop",
+    "train_noise": 0.0,
+    "init_std": 0.1,
+    "hidden_dim": 32,
+    "channels": [
+      8,
+      16
+    ],
+    "dropout": 0.1,
+    "seed": 0,
+    "data_dir": "data",
+    "output_dir": "results",
+    "tag": ""
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "selection_rule": "highest mean validation accuracy",
+  "selected": "sel-L6-single-4q",
+  "rows": [
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 1,
+      "reupload": false,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=1 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "sel-L1-single-4q",
+      "val_accuracy_mean": 0.9383333333333334,
+      "val_accuracy_std": 0.01773649721149398,
+      "test_accuracy_mean": 0.9543741480234144,
+      "test_accuracy_std": 0.028042649980780203,
+      "val_accuracy": [
+        0.9575,
+        0.935,
+        0.9225
+      ],
+      "test_accuracy": [
+        0.9742602838585518,
+        0.9665624248255954,
+        0.9222997353860958
+      ],
+      "circuit_params": 12,
+      "head_params": 20,
+      "mean_epoch_time_s": 0.5995840350689832
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 2,
+      "reupload": false,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=2 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "sel-L2-single-4q",
+      "val_accuracy_mean": 0.9566666666666667,
+      "val_accuracy_std": 0.01376892636821524,
+      "test_accuracy_mean": 0.9673642851415284,
+      "test_accuracy_std": 0.004070576584555233,
+      "val_accuracy": [
+        0.9575,
+        0.9425,
+        0.97
+      ],
+      "test_accuracy": [
+        0.9663218667308154,
+        0.9639162857830166,
+        0.9718547029107529
+      ],
+      "circuit_params": 24,
+      "head_params": 32,
+      "mean_epoch_time_s": 0.7679793342210662
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 3,
+      "reupload": false,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=3 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "sel-L3-single-4q",
+      "val_accuracy_mean": 0.9916666666666667,
+      "val_accuracy_std": 0.005204164998665346,
+      "test_accuracy_mean": 0.9887739555769385,
+      "test_accuracy_std": 0.0026388393347613536,
+      "val_accuracy": [
+        0.99,
+        0.9875,
+        0.9975
+      ],
+      "test_accuracy": [
+        0.9896560019244648,
+        0.9858070724079865,
+        0.9908587923983642
+      ],
+      "circuit_params": 36,
+      "head_params": 44,
+      "mean_epoch_time_s": 0.8195399202904405
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 4,
+      "reupload": false,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=4 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "sel-L4-single-4q",
+      "val_accuracy_mean": 0.9900000000000001,
+      "val_accuracy_std": 0.006614378277661461,
+      "test_accuracy_mean": 0.9915002806511106,
+      "test_accuracy_std": 0.0023732898062623197,
+      "val_accuracy": [
+        0.9925,
+        0.9825,
+        0.995
+      ],
+      "test_accuracy": [
+        0.9942266057252827,
+        0.9898965600192446,
+        0.9903776762088045
+      ],
+      "circuit_params": 48,
+      "head_params": 56,
+      "mean_epoch_time_s": 1.010264753841976
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 6,
+      "reupload": false,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=6 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "sel-L6-single-4q",
+      "val_accuracy_mean": 0.9933333333333333,
+      "val_accuracy_std": 0.0014433756729740337,
+      "test_accuracy_mean": 0.9909389784299575,
+      "test_accuracy_std": 0.0027777256155382753,
+      "val_accuracy": [
+        0.9925,
+        0.9925,
+        0.995
+      ],
+      "test_accuracy": [
+        0.9925426990618235,
+        0.9925426990618235,
+        0.9877315371662256
+      ],
+      "circuit_params": 72,
+      "head_params": 80,
+      "mean_epoch_time_s": 1.2667179776879494
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 2,
+      "reupload": true,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=2 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "sel-L2-reup-4q",
+      "val_accuracy_mean": 0.9516666666666667,
+      "val_accuracy_std": 0.031057741922640384,
+      "test_accuracy_mean": 0.9612701467404378,
+      "test_accuracy_std": 0.028222293723478415,
+      "val_accuracy": [
+        0.9875,
+        0.9325,
+        0.935
+      ],
+      "test_accuracy": [
+        0.9906182343035843,
+        0.9588645657926389,
+        0.9343276401250902
+      ],
+      "circuit_params": 24,
+      "head_params": 32,
+      "mean_epoch_time_s": 0.7351592176438619
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 3,
+      "reupload": true,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=3 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "sel-L3-reup-4q",
+      "val_accuracy_mean": 0.9608333333333333,
+      "val_accuracy_std": 0.01941863366288512,
+      "test_accuracy_mean": 0.9699302381525138,
+      "test_accuracy_std": 0.015206620764281026,
+      "val_accuracy": [
+        0.9825,
+        0.945,
+        0.955
+      ],
+      "test_accuracy": [
+        0.9843637238393071,
+        0.9713735867211931,
+        0.9540534038970412
+      ],
+      "circuit_params": 36,
+      "head_params": 44,
+      "mean_epoch_time_s": 1.0236934925998664
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 4,
+      "reupload": true,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=4 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "sel-L4-reup-4q",
+      "val_accuracy_mean": 0.9783333333333334,
+      "val_accuracy_std": 0.006291528696058934,
+      "test_accuracy_mean": 0.9838024216181541,
+      "test_accuracy_std": 0.006771329366865768,
+      "val_accuracy": [
+        0.985,
+        0.9775,
+        0.9725
+      ],
+      "test_accuracy": [
+        0.9846042819340871,
+        0.9901371181140245,
+        0.9766658648063508
+      ],
+      "circuit_params": 48,
+      "head_params": 56,
+      "mean_epoch_time_s": 1.2657836176021697
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 6,
+      "reupload": true,
+      "n_features": 4,
+      "label": "SEL \u00b7 L=6 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "sel-L6-reup-4q",
+      "val_accuracy_mean": 0.9824999999999999,
+      "val_accuracy_std": 0.0025000000000000022,
+      "test_accuracy_mean": 0.9851655841552401,
+      "test_accuracy_std": 0.004113004122598701,
+      "val_accuracy": [
+        0.9825,
+        0.985,
+        0.98
+      ],
+      "test_accuracy": [
+        0.9824392590810681,
+        0.9898965600192446,
+        0.9831609333654078
+      ],
+      "circuit_params": 72,
+      "head_params": 80,
+      "mean_epoch_time_s": 1.549728177735556
+    },
+    {
+      "ansatz": "hardware_efficient",
+      "n_layers": 2,
+      "reupload": false,
+      "n_features": 4,
+      "label": "HEA \u00b7 L=2 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "hea-L2-single-4q",
+      "val_accuracy_mean": 0.9666666666666668,
+      "val_accuracy_std": 0.04049176871085448,
+      "test_accuracy_mean": 0.9692887498997674,
+      "test_accuracy_std": 0.035093735298335024,
+      "val_accuracy": [
+        0.9875,
+        0.92,
+        0.9925
+      ],
+      "test_accuracy": [
+        0.9882126533557855,
+        0.9287948039451528,
+        0.9908587923983642
+      ],
+      "circuit_params": 16,
+      "head_params": 24,
+      "mean_epoch_time_s": 0.6944775259122252
+    },
+    {
+      "ansatz": "hardware_efficient",
+      "n_layers": 4,
+      "reupload": false,
+      "n_features": 4,
+      "label": "HEA \u00b7 L=4 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "hea-L4-single-4q",
+      "val_accuracy_mean": 0.9858333333333333,
+      "val_accuracy_std": 0.006291528696058993,
+      "test_accuracy_mean": 0.9882126533557853,
+      "test_accuracy_std": 0.003592298417865783,
+      "val_accuracy": [
+        0.985,
+        0.9925,
+        0.98
+      ],
+      "test_accuracy": [
+        0.9896560019244648,
+        0.9908587923983642,
+        0.9841231657445273
+      ],
+      "circuit_params": 32,
+      "head_params": 40,
+      "mean_epoch_time_s": 0.8575175213297673
+    },
+    {
+      "ansatz": "hardware_efficient",
+      "n_layers": 6,
+      "reupload": false,
+      "n_features": 4,
+      "label": "HEA \u00b7 L=6 \u00b7 single enc. \u00b7 4 qubits",
+      "slug": "hea-L6-single-4q",
+      "val_accuracy_mean": 0.9883333333333334,
+      "val_accuracy_std": 0.0038188130791298944,
+      "test_accuracy_mean": 0.9914200946195173,
+      "test_accuracy_std": 0.001805521650099866,
+      "val_accuracy": [
+        0.9875,
+        0.985,
+        0.9925
+      ],
+      "test_accuracy": [
+        0.9932643733461631,
+        0.9896560019244648,
+        0.991339908587924
+      ],
+      "circuit_params": 48,
+      "head_params": 56,
+      "mean_epoch_time_s": 1.0515014917130532
+    },
+    {
+      "ansatz": "hardware_efficient",
+      "n_layers": 2,
+      "reupload": true,
+      "n_features": 4,
+      "label": "HEA \u00b7 L=2 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "hea-L2-reup-4q",
+      "val_accuracy_mean": 0.9691666666666666,
+      "val_accuracy_std": 0.016072751268321608,
+      "test_accuracy_mean": 0.9793120038489295,
+      "test_accuracy_std": 0.006268373452391314,
+      "val_accuracy": [
+        0.9575,
+        0.9625,
+        0.9875
+      ],
+      "test_accuracy": [
+        0.9732980514794323,
+        0.9788308876593698,
+        0.9858070724079865
+      ],
+      "circuit_params": 16,
+      "head_params": 24,
+      "mean_epoch_time_s": 0.7835897018628506
+    },
+    {
+      "ansatz": "hardware_efficient",
+      "n_layers": 4,
+      "reupload": true,
+      "n_features": 4,
+      "label": "HEA \u00b7 L=4 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "hea-L4-reup-4q",
+      "val_accuracy_mean": 0.9591666666666666,
+      "val_accuracy_std": 0.018085445345175588,
+      "test_accuracy_mean": 0.9716943308475664,
+      "test_accuracy_std": 0.011319870912584299,
+      "val_accuracy": [
+        0.95,
+        0.9475,
+        0.98
+      ],
+      "test_accuracy": [
+        0.9723358191003127,
+        0.9600673562665384,
+        0.982679817175848
+      ],
+      "circuit_params": 32,
+      "head_params": 40,
+      "mean_epoch_time_s": 0.971313955442747
+    },
+    {
+      "ansatz": "hardware_efficient",
+      "n_layers": 6,
+      "reupload": true,
+      "n_features": 4,
+      "label": "HEA \u00b7 L=6 \u00b7 re-upload \u00b7 4 qubits",
+      "slug": "hea-L6-reup-4q",
+      "val_accuracy_mean": 0.9491666666666667,
+      "val_accuracy_std": 0.022407216099581226,
+      "test_accuracy_mean": 0.9567797289712132,
+      "test_accuracy_std": 0.01743396282703963,
+      "val_accuracy": [
+        0.9375,
+        0.935,
+        0.975
+      ],
+      "test_accuracy": [
+        0.9470772191484244,
+        0.9463555448640847,
+        0.9769064229011306
+      ],
+      "circuit_params": 48,
+      "head_params": 56,
+      "mean_epoch_time_s": 1.3037721508001494
+    },
+    {
+      "ansatz": "strongly_entangling",
+      "n_layers": 4,
+      "reupload": false,
+      "n_features": 8,
+      "label": "SEL \u00b7 L=4 \u00b7 single enc. \u00b7 8 qubits",
+      "slug": "sel-L4-single-8q",
+      "val_accuracy_mean": 0.9775,
+      "val_accuracy_std": 0.00901387818865995,
+      "test_accuracy_mean": 0.9809959105123887,
+      "test_accuracy_std": 0.008189581203054696,
+      "val_accuracy": [
+        0.98,
+        0.985,
+        0.9675
+      ],
+      "test_accuracy": [
+        0.9793120038489295,
+        0.9898965600192446,
+        0.9737791676689921
+      ],
+      "circuit_params": 96,
+      "head_params": 104,
+      "mean_epoch_time_s": 1.9183630897534183
+    }
+  ]
+}
