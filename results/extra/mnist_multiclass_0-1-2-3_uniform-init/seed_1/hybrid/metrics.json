@@ -1,0 +1,55 @@
+{
+  "val_accuracy": 0.985,
+  "test_accuracy": 0.9910993504931441,
+  "test_loss": 0.03577149286866188,
+  "macro_f1": 0.9910490080511033,
+  "best_epoch": 12,
+  "train_time_s": 17.939949625026202,
+  "mean_epoch_time_s": 1.1957311196019873,
+  "params": {
+    "feature_extractor": 9636,
+    "quantum_circuit": 72,
+    "output_scaling": 8,
+    "head": 80,
+    "total": 9716
+  },
+  "confusion_matrix": [
+    [
+      976,
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      1129,
+      5,
+      1
+    ],
+    [
+      3,
+      4,
+      1019,
+      6
+    ],
+    [
+      2,
+      0,
+      12,
+      996
+    ]
+  ],
+  "circuit": {
+    "n_qubits": 4,
+    "n_layers": 6,
+    "ansatz": "strongly_entangling",
+    "data_reuploading": false,
+    "encoding_layers": 1,
+    "measured_qubits": 4,
+    "trainable_circuit_parameters": 72,
+    "device": "default.qubit",
+    "diff_method": "backprop",
+    "noise_prob": 0.0,
+    "shots": null
+  }
+}
