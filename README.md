@@ -5,6 +5,7 @@
 **A small CNN compresses each MNIST / Fashion-MNIST image to four numbers; a 4-qubit variational quantum circuit classifies them.**
 **Trained end-to-end with PyTorch + PennyLane and benchmarked against capacity-matched classical baselines — without any claim of quantum advantage.**
 
+[![tests](https://github.com/rasidi3112/hybrid-quantum-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/rasidi3112/hybrid-quantum-classifier/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)
 ![PennyLane](https://img.shields.io/badge/PennyLane-0.43%2B-00B4D8)
